@@ -20,5 +20,14 @@ Conscients que ces pratiques évoluent au fur et à mesure du projet, l'objectif
   * Utilisation d'un commit de merge qui suit également la convention de nommage décrite plus haut. **Le mot merge ne doit pas apparaitre dans le nom du commit**.
   * Pas de fast forward
 
-
+## Code
+* Nous avons mis en place des linters standards et assez stricts afin de garantir au maximum l'homogénéité du code et le respect de bonnes pratiques
+* Les interfaces et types Typescript sont dans des fichiers se terminant par .interface.ts
+* Les tests unitaires sont dans des fichiers se terminant par .unit.test.ts
+* Les tests d'intégration sont dans des fichiers se terminant par .integration.test.ts
+* Les fichiers de style CSS sont dans des fichiers se terminant par .module.scss
+* Les fichiers sont colocalisés et identifiés via leurs extensions   
+ `Exemple: footer.ts, footer.interface.ts, footer.unit.test.ts sont tous dans le même dossier`
+* Le code est en français au maximum. Seul le nom de certains termes techniques et standards liés aux librairies utilisées restent en anglais.  
+`Exemple: get, set, use... restent en anglais`
 
