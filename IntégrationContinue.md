@@ -10,7 +10,9 @@ Nous utilisons la définition donnée par cet article de Martin Fowler :
 
 ### Implémentation
 
-Pour cela, nous souhaitons entre autres faire une passe de vérifications automatisées sur notre code sur toutes les branches en cours de développement. L'outil que nous utilisons est Github Actions.
+Pour cela, nous souhaitons entre autres faire une passe de vérifications automatisées sur notre code sur toutes les branches en cours de développement. L'outil que nous utilisons est [GitHub Actions][ga].
+
+[ga]: https://docs.github.com/en/actions
 
 Les résultats de ces vérifications sont disponibles ici :
 
@@ -26,6 +28,7 @@ Les tests unitaires sont simples à configurer dans Github Actions.
 
 Pour les tests d'intégration nécessitant une base de donnée (essentiellement les tests de repository), la configuration nécessite de s'intéresser à la configuration d'une base de donnée dans les workflows Github Action.
 
+- [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
 - [About Service Containers](https://docs.github.com/en/actions/using-containerized-services/about-service-containers)
 - [Creating Postgres Service Containers](https://docs.github.com/en/actions/using-containerized-services/creating-postgresql-service-containers)
 
