@@ -10,6 +10,10 @@ Nous souhaitons tendre à l'intégration continue, c'est à dire intégrer notre
 
 Pour cela, nous souhaitons entre autres faire une passe de vérifications automatisées sur notre code sur toutes les branches en cours de développement. L'outil que nous utilisons est Github Actions.
 
+Les résultats de ces vérifications sont disponibles ici :
+
+- https://github.com/DITP-pilotage/pilote-2/actions
+
 Nos vérifications automatiques comprennent des linters qui vérifie des règles prédéfinies sur le code, et des tests automatisés, qui exécutent le code.
 
 Ces tests automatisés se divisent en plusieurs catégories.
