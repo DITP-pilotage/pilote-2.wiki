@@ -5,8 +5,10 @@ Tout dépend du type de documentation que vous cherchez mais voici une liste vou
 
 > Sur ce wiki
 
+- [[PratiquesDeDeveloppement]]
 - [[IntégrationContinue]]
 - [[TestsUnitaires]]
+- [[Repository]]
 
 ### Installation et/ou configuration du projet
 
