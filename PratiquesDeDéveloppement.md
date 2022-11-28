@@ -23,7 +23,7 @@ Conscients que ces pratiques évoluent au fur et à mesure du projet, l'objectif
 ## Code
 * Nous avons mis en place des linters standards et assez stricts afin de garantir au maximum l'homogénéité du code et le respect de bonnes pratiques
 * Les interfaces et types Typescript sont dans des fichiers se terminant par .interface.ts
-* Les tests unitaires sont dans des fichiers se terminant par .unit.test.ts
+* Les [[TestsUnitaires]] sont dans des fichiers se terminant par .unit.test.ts
 * Les tests d'intégration sont dans des fichiers se terminant par .integration.test.ts
 * Les fichiers de style CSS sont dans des fichiers se terminant par .module.scss
 * Les fichiers sont colocalisés et identifiés via leurs extensions   
