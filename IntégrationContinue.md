@@ -20,7 +20,7 @@ Nos vérifications automatiques comprennent des linters qui vérifie des règles
 
 Ces tests automatisés se divisent en plusieurs catégories.
 
-Côté backend par exemple, on trouve les tests unitaires, qui n'ont pas besoin de base de données ni d'appels HTTP pour s'exécuter, et des tests d'intégration avec la base de données.
+Côté backend par exemple, on trouve les [[TestsUnitaires]], qui n'ont pas besoin de base de données ni d'appels HTTP pour s'exécuter, et des tests d'intégration avec la base de données.
 
 Les tests unitaires sont simples à configurer dans Github Actions.
 
