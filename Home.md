@@ -16,7 +16,7 @@ Tout dépend du type de documentation que vous cherchez mais voici une liste vou
 
 ### Historique de nos décisions d'architecture (ADR)
 
-> Le dossier /docs à la racine du projet.
+> Le dossier /doc/adr à la racine du projet.
 
 - <https://github.com/DITP-pilotage/pilote-2/blob/main/doc/adr>
 
