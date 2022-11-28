@@ -18,6 +18,8 @@ Tout dépend du type de documentation que vous cherchez mais voici une liste vou
 
 > Le dossier /docs à la racine du projet.
 
+- <https://github.com/DITP-pilotage/pilote-2/blob/main/doc/adr>
+
 ### Documentation métier
 
 > Les tests dans l'application. Au besoin un commentaire dans le code peut être présent sur des règles métiers particulières.
