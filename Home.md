@@ -11,7 +11,7 @@ Tout dépend du type de documentation que vous cherchez mais voici une liste vou
 
 > Le/les fichiers README présents dans le projet.
 
-- https://github.com/DITP-pilotage/pilote-2/blob/main/README.md
+- ../blob/main/README.md
 - https://github.com/DITP-pilotage/pilote-2/blob/main/data/pilote_data_jobs/README.md
 
 ### Historique de nos décisions d'architecture (ADR)
