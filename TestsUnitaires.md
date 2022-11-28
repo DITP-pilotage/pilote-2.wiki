@@ -8,4 +8,5 @@ Nous utilisons la définition de Martin Fowler pour l'expression "Test Unitaire"
 
 ### Voir aussi
 
+- [[PratiquesDeDéveloppement]]
 - [[IntégrationContinue]]
