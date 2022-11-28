@@ -2,6 +2,8 @@ Nous souhaitons tendre à l'intégration continue, c'est à dire intégrer notre
 
 ### Définitions
 
+Nous utilisons la définition donnée par cet article de Martin Fowler :
+
 - [Continuous Integration][ci]
 
 [ci]: https://martinfowler.com/articles/continuousIntegration.html
