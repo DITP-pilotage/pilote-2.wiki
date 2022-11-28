@@ -5,7 +5,7 @@ Tout dépend du type de documentation que vous cherchez mais voici une liste vou
 
 > Sur ce wiki
 
-- [[PratiquesDeDeveloppement]]
+- [[PratiquesDeDéveloppement]]
 - [[IntégrationContinue]]
 - [[TestsUnitaires]]
 - [[Repository]]
