@@ -24,7 +24,7 @@ Ces tests automatisés se divisent en plusieurs catégories.
 
 Côté backend par exemple, on trouve les [[TestsUnitaires]], qui n'ont pas besoin de base de données ni d'appels HTTP pour s'exécuter, et des tests d'intégration avec la base de données.
 
-Les tests unitaires sont simples à configurer dans Github Actions.
+Les tests unitaires sont simples à configurer dans GitHub Actions.
 
 Pour les tests d'intégration nécessitant une base de donnée (essentiellement les tests de repository), la configuration nécessite de s'intéresser à la configuration d'une base de donnée dans les workflows Github Action.
 
