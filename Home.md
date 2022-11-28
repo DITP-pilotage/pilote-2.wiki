@@ -2,16 +2,23 @@
 Tout dépend du type de documentation que vous cherchez mais voici une liste vous permettant de vous y retrouver.
 
 ### Pratiques de travail et base de connaissances
+
 > Sur ce wiki
 
+- [[IntégrationContinue]]
+
 ### Installation et/ou configuration du projet
+
 > Le/les fichiers README présents dans le projet.
 
 ### Historique de nos décisions d'architecture (ADR)
+
 > Le dossier /docs à la racine du projet.
 
 ### Documentation métier
+
 > Les tests dans l'application. Au besoin un commentaire dans le code peut être présent sur des règles métiers particulières.
 
 ### Documentation du code
+
 > Via l'usage de Typescript et la façon de nommer les variables / fonctions. Au besoin un commentaire peut être présent sur les fonctions qui pourraient porter à confusion.
