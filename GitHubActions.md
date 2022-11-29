@@ -19,3 +19,7 @@ Tips :
 - Si on utilise le cli "dotenv", bien séparer la commande dotenv de la suite avec "--", sinon les options seront passées à la commande "dotenv", par exemple :
     - :-1: `dotenv -e .env.ci prisma migrate reset --force`
     - :+1: `dotenv -e .env.ci -- prisma migrate reset --force`
+
+Questions :
+
+- Est-ce qu'on utilise l'image docker Scalingo pour le PG de tests ? Seb : je n'ai pas réussi à la faire démarrer :shrug: 
