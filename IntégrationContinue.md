@@ -10,9 +10,7 @@ Nous utilisons la définition donnée par cet article de Martin Fowler :
 
 ### Implémentation
 
-Pour cela, nous souhaitons entre autres faire une passe de vérifications automatisées sur notre code sur toutes les branches en cours de développement. L'outil que nous utilisons est [GitHub Actions][ga].
-
-[ga]: https://docs.github.com/en/actions
+Pour cela, nous souhaitons entre autres faire une passe de vérifications automatisées sur notre code sur toutes les branches en cours de développement. L'outil que nous utilisons est [[GitHubActions]].
 
 Les résultats de ces vérifications sont disponibles ici :
 
