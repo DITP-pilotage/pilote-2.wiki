@@ -17,5 +17,5 @@ Tips :
 - Dans une step d'un job, si une tâche npm doit lancer un script à partir d'un fichier, par exemple le script "scripts/test_ci.sh", on ne peut pas faire "scripts/test_ci.sh", on doit préfixer la commande par "bash" : `bash scripts/test_ci.sh`
 - La commande `prisma migrate reset` ne s'exécute pas si elle n'est pas dans une session interactive, ajouter l'option "--force" : `prisma migrate reset --force`
 - Si on utilise le cli "dotenv", bien séparer la commande dotenv de la suite avec "--", sinon les options seront passées à la commande "dotenv", par exemple :
-    - `dotenv -e .env.ci prisma migrate reset --force` = :-1:
-    - `dotenv -e .env.ci -- prisma migrate reset --force` = :+1: 
+    - :-1: `dotenv -e .env.ci prisma migrate reset --force`
+    - :+1: `dotenv -e .env.ci -- prisma migrate reset --force`
