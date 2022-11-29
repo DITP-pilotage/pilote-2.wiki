@@ -19,6 +19,7 @@ Tips :
 - Si on utilise le cli "dotenv", bien séparer la commande dotenv de la suite avec "--", sinon les options seront passées à la commande "dotenv", par exemple :
     - :-1: `dotenv -e .env.ci prisma migrate reset --force`
     - :+1: `dotenv -e .env.ci -- prisma migrate reset --force`
+- On a choisi de faire tourner le job des tests sur le runner car quand on le faisait tourner dans un container, celui-ci ne récupérait pas le cache des jobs précédent qui tournent sur le runner également (utiliser le cache raccourcis beaucoup les étapes npm install etc.).
 
 Questions :
 
