@@ -24,10 +24,4 @@ Côté backend par exemple, on trouve les [[TestsUnitaires]], qui n'ont pas beso
 
 Les tests unitaires sont simples à configurer dans GitHub Actions.
 
-Pour les tests d'intégration nécessitant une base de donnée (essentiellement les tests de [[Repository]]), la configuration nécessite de s'intéresser à la configuration d'une base de donnée dans les workflows GitHub Action.
-
-- [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
-- [About Service Containers](https://docs.github.com/en/actions/using-containerized-services/about-service-containers)
-- [Creating Postgres Service Containers](https://docs.github.com/en/actions/using-containerized-services/creating-postgresql-service-containers)
-
-Au jour de la rédaction de cette page (2022-11-28), ce travail est en cours de réalisation.
+Pour les tests d'intégration nécessitant une base de donnée (essentiellement les tests de [[Repository]]), le workflow GitHub Action utilise un service Postgres dans un container.
