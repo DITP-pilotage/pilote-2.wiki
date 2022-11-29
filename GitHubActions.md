@@ -6,7 +6,7 @@ GitHub Actions s'appuie sur la notion d'actions et de workflows, configurés par
 
 - https://github.com/DITP-pilotage/pilote-2/tree/main/.github
 
-Pour les tests d'intégration nécessitant une base de donnée (essentiellement les tests de [[Repository]]), le job nécessite de configurer un service Postgres tournant dans un container.
+Pour les tests d'intégration nécessitant une base de donnée (essentiellement les tests de [[Repository]]), le job des tests nécessite de configurer un service Postgres tournant dans un container.
 
 - [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
 - [About Service Containers](https://docs.github.com/en/actions/using-containerized-services/about-service-containers)
