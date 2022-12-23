@@ -49,3 +49,23 @@ Le bénéfice de ce fonctionnement est que les repositories utilisés par le fro
 Ce fonctionnement permet également de cantonner toutes les références à des frameworks externes comme Prisma au répertoire infrastructure. En dehors du répertoire d'infrastructure, le code ne doit pas avoir connaissance de Prisma ni des objets gérés par Prisma. 
 
 L'inconvénient de ce fonctionnement est d'ajouter du code car il oblige à spécifier explicitement une interface pour les repositories.
+
+### Point de détail
+
+Afin de cantonner les objets Prisma à l'intérieur du répertoire infrastructure, les méthodes de répositories ne renvoient pas les objets prisma directement, mais un objet métier construit à partir des résultats renvoyés par les requêtes Prisma.
+
+Voir par exemple la méthode `mapToDomain()` dans la fonction ci-dessous, qui trouve un chantier par son id dans la base de données et qui le renvoit :
+
+```typescript
+  async getById(id: string) {
+    const chantierPrisma = await this.prisma.chantier.findUnique({
+      where: { id },
+    });
+    if (!chantierPrisma) {
+      throw new Error(`Erreur: Chantier '${id}' non trouvé.`);
+    }
+    return mapToDomain(chantierPrisma);
+  }
+```
+
+Dans cet exemple, la fonction `mapToDomain()` a la responsabilité de construire un objet métier à partir de l'objet Prisma.
