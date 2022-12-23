@@ -2,6 +2,10 @@
 Lors du démarrage du projet nous avons établi une liste de standards et de pratiques que nous aimerions adopter.  
 Conscients que ces pratiques évoluent au fur et à mesure du projet, l'objectif de cette page est donc de les référencer de manière exhaustive et le plus à jour possible.
 
+## Architecture du Backend
+
+Voir [[ArchitectureDuBackend]].
+
 ## Git
 * Création d'une nouvelle branche depuis la branche main pour chaque nouveau ticket (format: numéroDeTicket-descriptif-bref).  
 `Exemple: 7-créer-le-pied-de-page`
