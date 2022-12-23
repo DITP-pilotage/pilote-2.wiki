@@ -34,6 +34,8 @@ src/server
         └── integrationTestSetup.ts
 ```
 
+### Principes
+
 L'idée principale est la séparation forte entre les classes de l'infrastructure et les classes du domaine, et le sens des dépendances : une classe du répertoire domain ne doit pas dépendre d'une classe de l'infrastructure.
 
 Pour savoir si la dépendance entre une classe domain et une classe infra est dans le bon sens, on peut se poser la question : "est-ce qu'un changement dans la classe infrastructure peut casser la compilation de la classe domain ?" La réponse à cette question doit être non.
