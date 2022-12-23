@@ -1,3 +1,5 @@
+À date (2022-12-23), les répertoires du backend sont structurés comme suit :
+
 ```bash
 src/server
 ├── domain
