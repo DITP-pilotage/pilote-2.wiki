@@ -33,3 +33,5 @@ src/server
     └── test
         └── integrationTestSetup.ts
 ```
+
+L'idée principale est la séparation forte entre les classes de l'infrastructure et les classes du domaine, et le sens des dépendances : une classe du répertoire domain ne doit pas dépendre d'une classe de l'infrastructure.
