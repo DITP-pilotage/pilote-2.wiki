@@ -36,6 +36,6 @@ src/server
 
 L'idée principale est la séparation forte entre les classes de l'infrastructure et les classes du domaine, et le sens des dépendances : une classe du répertoire domain ne doit pas dépendre d'une classe de l'infrastructure.
 
-Pour savoir si les dépendances entre une classe domain et une classe infra sont dans le bon sens, on peut se poser la question : "est-ce qu'un changement dans la classe infrastructure peut casser la compilation de la classe domain ?" La réponse à cette question doit être non.
+Pour savoir si la dépendance entre une classe domain et une classe infra est dans le bon sens, on peut se poser la question : "est-ce qu'un changement dans la classe infrastructure peut casser la compilation de la classe domain ?" La réponse à cette question doit être non.
 
 Le code frontend utilise du code backend, mais il n'utilise que des objets du répertoires domain, à l'exception du fichier `src/server/infrastructure/Dependencies.ts`. Ce fichier `Dependencies.ts` est en charge d'instancier et de rendre accessibles des objets implémentant les interfaces définies dans le domaine.
