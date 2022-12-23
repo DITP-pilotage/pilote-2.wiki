@@ -38,4 +38,12 @@ L'idée principale est la séparation forte entre les classes de l'infrastructur
 
 Pour savoir si la dépendance entre une classe domain et une classe infra est dans le bon sens, on peut se poser la question : "est-ce qu'un changement dans la classe infrastructure peut casser la compilation de la classe domain ?" La réponse à cette question doit être non.
 
-Le code frontend utilise du code backend, mais il n'utilise que des objets du répertoires domain, à l'exception du fichier `src/server/infrastructure/Dependencies.ts`. Ce fichier `Dependencies.ts` est en charge d'instancier et de rendre accessibles des objets implémentant les interfaces définies dans le domaine.
+Le code frontend utilise du code backend, mais il n'utilise que des objets du répertoires domain, à l'exception du fichier `src/server/infrastructure/Dependencies.ts`. Ce fichier `Dependencies.ts` est en charge d'instancier et de rendre accessibles des objets implémentant les interfaces définies dans le domaine, comme les repositories.
+
+### Conséquences
+
+Le bénéfice de ce fonctionnement est que les repositories utilisés par le frontend sont interchangeables : on peut démarrer l'application avec des repositories générant des valeurs en mémoire (utile pour le développement), ou avec des repositories s'appuyant sur une vraie base de données.
+
+Ce fonctionnement permet également de cantonner toutes les références à des frameworks externes comme Prisma au répertoire infrastructure. En dehors du répertoire d'infrastructure, le code ne doit pas avoir connaissance de Prisma ni des objets gérés par Prisma. 
+
+L'inconvénient de ce fonctionnement est d'ajouter du code car il oblige à spécifier explicitement une interface pour les repositories.
