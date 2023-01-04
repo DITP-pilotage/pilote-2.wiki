@@ -6,7 +6,7 @@ Avec VS Code on peut utiliser un plugin pour sélectionner la nouvelle version d
 
 Principe :
 
-1. Mettre la nouvelle version dans le package.json
+1. Mettre la nouvelle version souhaitée dans le package.json
 1. Faire npm install
 1. Check : lancer le linter, lancer les tests, lancer la compilation
 1. Check : lancer `npm run build` et `npm start` pour lancer l'application et vérifier que tout fonctionne dans les grandes lignes
