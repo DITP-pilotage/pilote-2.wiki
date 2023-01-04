@@ -1,8 +1,4 @@
-```bash
-npm outdated
-```
-
-Permet de voir la version courante, la version demandée, et la dernière version disponible pour chaque librairie. Précéder la commande par `npm ci` pour être à jour des paquets demandés est une bonne idée.
+La commande `npm outdated` permet de voir la version courante, la version demandée, et la dernière version disponible pour chaque librairie. Précéder la commande par `npm ci` pour être à jour des paquets demandés est une bonne idée.
 
 On souhaite monter au moins les versions mineures et patch.
 
