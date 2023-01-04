@@ -37,3 +37,7 @@ Voir [[ArchitectureDuBackend]].
 * Le code doit être autoportant via le nommage des variables et des fonctions et doit être complété par les tests.
 * La présence de commentaire dans le code, bien que pas strictement interdite, est un bad smell et doit lever une alerte lors de la revue de code. 
 * La pratique du TDD n'est pas obligatoire, cependant il est fortement conseillé lors du pair ou du mob programming.
+
+## Mises à jour des versions NPM
+
+Voir [[MisesAJourDesPaquetsNPM]].
