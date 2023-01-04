@@ -8,9 +8,11 @@ Principe :
 
 1. Mettre la nouvelle version dans le package.json
 1. Faire npm install
+1. Check : lancer le linter, lancer les tests, lancer la compilation
+1. Check : lancer l'application et vérifier que tout fonctionne dans les grandes lignes
 
 Faire un commit de mise à jour de toutes les mineur et patch, et s'il y a des changement de version majeure, faire un commit à part. Pour les montées de version majeures, bien lire le changelog de chaque lib, identifier les breaking changes et les traiter dans le même commit que la montée de version correspondante. Pour des changements de version majeure compliqués, on peut les isoler chacune dans leur commit.
 
 Note : `npm update` est déconseillé car il ne met pas à jour le package.json.
 
-Note : `npm audit` permet de détecter les vulnérabilités de nos dépendances.
+Note : `npm audit` permet de détecter les vulnérabilités de nos dépendances. Parfois il remonte des vulnérabilités des dépendances de nos dépendances, on ne peut pas toujours tout corriger.
