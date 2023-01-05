@@ -37,6 +37,7 @@ Voir [[ArchitectureDuBackend]].
 * Le code doit être autoportant via le nommage des variables et des fonctions et doit être complété par les tests.
 * La présence de commentaire dans le code, bien que pas strictement interdite, est un bad smell et doit lever une alerte lors de la revue de code. 
 * La pratique du TDD n'est pas obligatoire, cependant il est fortement conseillé lors du pair ou du mob programming.
+* Pour générer des jeux de données aléatoires, on utilise des fixtures, voir le répertoire `src/fixtures`. Un autre pattern possible est le pattern Builder, comme montré dans cet exemple : <https://gitlab.com/mickaelw/demo-clean-architecture-frontend/-/blob/Part1/src/app/pokemon/usecases/pokemon.builder.ts>
 
 ## Mises à jour des versions NPM
 
