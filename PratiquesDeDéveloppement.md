@@ -38,6 +38,7 @@ Voir [[ArchitectureDuBackend]].
 * La présence de commentaire dans le code, bien que pas strictement interdite, est un bad smell et doit lever une alerte lors de la revue de code. 
 * La pratique du TDD n'est pas obligatoire, cependant il est fortement conseillé lors du pair ou du mob programming.
 * Pour générer des jeux de données aléatoires, on utilise des fixtures, voir le répertoire `src/fixtures`. Un autre pattern possible est le pattern Builder, comme montré dans cet exemple : <https://gitlab.com/mickaelw/demo-clean-architecture-frontend/-/blob/Part1/src/app/pokemon/usecases/pokemon.builder.ts>
+- Un article intéressant sur les migrations Prisma : <https://www.prisma.io/docs/guides/database/production-troubleshooting>
 
 ## Mises à jour des versions NPM
 
