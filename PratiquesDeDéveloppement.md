@@ -52,12 +52,11 @@ Voir [[MisesAJourDesPaquetsNPM]].
         - Le modèle suivi est celui-ci : <https://gitlab.com/mickaelw/demo-clean-architecture-frontend/-/blob/Part1/src/app/pokemon/usecases/pokemon.builder.ts>
         - Une bonne référence pour le pattern builder est le livre "Effective Java, 3rd Edition", Item 2: Consider a builder when faced with many constructor parameters.
 - Il y a un troisième besoin qui est en cours d'évaluation, le besoin d'insérer des seeds anonymisées et versionnées avec le code pour pouvoir développer l'application avec une base de donnée locale remplie. Il semble que le plus proche de ce besoin dans ce qu'on a déjà est la possibilité de générer des données sous forme de lignes à insérer en base.
-    - <https://www.prisma.io/docs/guides/database/seed-database>
+    - Prisma propose un mécanisme de seed qui utilise plutôt des lignes de base de données que des objets applicatifs : <https://www.prisma.io/docs/guides/database/seed-database>
 
 Notes :
 - Les objets applicatifs sont légèrement différents dans leur structure des objets représentants les lignes de bases de données, donc on ne peut pas forcément utiliser les mêmes builders / fixtures pour les deux
 - Comme l'application Web ne fait que des lectures sur la base, on n'a pas de méthode d'insertion de données applicatives à ce jour
-- Prisma propose un mécanisme de seed qui utilise plutôt des lignes de base de données que des objets applicatifs
 
 ## Checklist de diagnostic d'un soucis sur l'application
 
