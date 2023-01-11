@@ -49,7 +49,12 @@ Voir [[MisesAJourDesPaquetsNPM]].
 - On a deux besoins un peu différents pour générer des données de test :
     - générer des objets applicatifs pour les afficher dans la Webapp, aujourd'hui les fixtures sont utilisées pour ça : voir le répertoire `src/fixtures`
     - générer des données pour insérer des lignes en base de données pour les tests d'intégration BDD de la Webapp, aujourd'hui les builders sont utilisés pour ça, voir le répertoire `src/server/infrastructure/test/rowBuilder`. Le modèle suivi est celui-ci : <https://gitlab.com/mickaelw/demo-clean-architecture-frontend/-/blob/Part1/src/app/pokemon/usecases/pokemon.builder.ts>
-- Il y a un troisième besoin qui est en cours d'évaluation, le besoin d'insérer des seeds anonymisées et versionnées avec le code pour pouvoir développer l'application avec une base de donnée locale remplie. Il semble que le plus proche de ce besoin dans ce qu'on a déjà est la possibilité de générer des données sous forme de lignes à insérer en base (1. comme l'application Web ne fait que des lectures sur la base, on n'a pas de méthode d'insertion de données applicatives à ce jour 2. Prisma propose un mécanisme de seed qui utilise plutôt des lignes de base de données que des objets applicatifs). 
+- Il y a un troisième besoin qui est en cours d'évaluation, le besoin d'insérer des seeds anonymisées et versionnées avec le code pour pouvoir développer l'application avec une base de donnée locale remplie. Il semble que le plus proche de ce besoin dans ce qu'on a déjà est la possibilité de générer des données sous forme de lignes à insérer en base. 
+
+Notes :
+- Les objets applicatifs sont légèrement différents dans leur structure des objets représentants les lignes de bases de données, donc on ne peut pas forcément utiliser les mêmes builders / fixtures pour les deux
+- Comme l'application Web ne fait que des lectures sur la base, on n'a pas de méthode d'insertion de données applicatives à ce jour
+- Prisma propose un mécanisme de seed qui utilise plutôt des lignes de base de données que des objets applicatifs
 
 ## Checklist de diagnostic d'un soucis sur l'application
 
