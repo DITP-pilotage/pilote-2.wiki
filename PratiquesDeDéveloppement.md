@@ -43,3 +43,11 @@ Voir [[ArchitectureDuBackend]].
 ## Mises à jour des versions NPM
 
 Voir [[MisesAJourDesPaquetsNPM]].
+
+## Checklist de diagnostic d'un soucis sur l'application
+
+La liste ci-dessous n'est pas exhaustive ni prescriptive. Suivez ce qui semble 
+- Observer le problème sur l'application
+- Aller sur le dashboard Scalingo
+    - Regarder le status et les logs du déploiement le plus récent, et / ou des déploiements précédents
+        - est-ce que les logscomparer avec un déploiement antérieur dont on pense qu'il s'est bien passé
