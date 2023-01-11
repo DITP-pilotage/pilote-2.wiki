@@ -41,7 +41,7 @@ Voir [[ArchitectureDuBackend]].
     - On a deux besoins un peu différents pour générer des données de test :
         - générer des objets applicatifs pour les afficher dans la Webapp, aujourd'hui les fixtures sont utilisées pour ça
         - générer des données pour insérer des lignes en base de données pour les tests d'intégration BDD de la Webapp, aujourd'hui les builders sont utilisés pour ça, voir le répertoire `src/server/infrastructure/test/rowBuilder`
-    - Il y a un troisième besoin qui est en cours d'évaluation, le besoin d'insérer des seeds anonymisées et versionnées avec le code pour pouvoir développer l'application avec une base de donnée locale remplie.
+    - Il y a un troisième besoin qui est en cours d'évaluation, le besoin d'insérer des seeds anonymisées et versionnées avec le code pour pouvoir développer l'application avec une base de donnée locale remplie. Il semble que le plus proche de ce besoin dans ce qu'on a déjà est la possibilité de générer des données sous forme de lignes à insérer en base (1. comme l'application Web ne fait que des lectures sur la base, on n'a pas de méthode d'insertion de données applicatives à ce jour 2. Prisma propose un mécanisme de seed qui utilise plutôt des lignes de base de données que des objets applicatifs). 
 - Un article intéressant sur les migrations Prisma : <https://www.prisma.io/docs/guides/database/production-troubleshooting>
 
 ## Mises à jour des versions NPM
