@@ -59,7 +59,7 @@ La liste ci-dessous n'est pas exhaustive ni prescriptive, c'est une base de réf
     - Est-ce que les métriques de CPU et de RAM sont "habituelles" ? Comparer avec les 24 ou 72 dernières heures par ex.
     - Aller sur les logs applicatifs (logs des containers web, router, et manager)
         - Est-ce qu'il y a des logs d'erreur ? Est-ce que des nouveaux logs d'erreurs apparaissent quand on reproduit le problème ?
-        - Au moment du déploiement, est-ce que le `postdeploy` indique les bons logs ? Est-ce que les migrations Prisma `prisma migrage` se sont bien passées ?
+        - Au moment du déploiement, est-ce que le `postdeploy` indique les bons logs ? Est-ce que les migrations Prisma `prisma migrate` se sont bien passées ?
         - On peut remonter plus loin dans le temps en récupérant les logs par le cli scalingo : `scalingo --region osc-fr1 --app pilote-ppg logs --lines 100000` 
     - Aller sur le dashboard Postgres
         - Est-ce que les métriques de CPU et de RAM sont "habituelles" ?
