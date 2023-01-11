@@ -46,12 +46,13 @@ Voir [[MisesAJourDesPaquetsNPM]].
 
 ## Génération de jeux de données
 
-- On a deux besoins un peu différents pour générer des données de test :
-    - générer des objets applicatifs pour les afficher dans la Webapp (ou pour les tests front automatisés), aujourd'hui les fixtures sont utilisées pour ça : voir le répertoire `src/fixtures`
+- On a trois besoins un peu différents pour générer des données de test :
+    - générer des objets applicatifs pour les tests front automatisés, aujourd'hui les fixtures sont utilisées pour ça : voir le répertoire `src/fixtures`
+    - générer des objets applicatifs pour les afficher dans la Webapp pendant le développement, aujourd'hui les fixtures sont aussi utilisées pour ça
     - générer des données pour insérer des lignes en base de données pour les tests d'intégration BDD de la Webapp, aujourd'hui les builders sont utilisés pour ça, voir le répertoire `src/server/infrastructure/test/rowBuilder`.
         - Le modèle suivi est celui-ci : <https://gitlab.com/mickaelw/demo-clean-architecture-frontend/-/blob/Part1/src/app/pokemon/usecases/pokemon.builder.ts>
         - Une bonne référence pour le pattern builder est le livre "Effective Java, 3rd Edition", Item 2: Consider a builder when faced with many constructor parameters.
-- Il y a un troisième besoin qui est en cours d'évaluation, le besoin d'insérer des seeds anonymisées et versionnées avec le code pour pouvoir développer l'application avec une base de donnée locale remplie. Il semble que le plus proche de ce besoin dans ce qu'on a déjà est la possibilité de générer des données sous forme de lignes à insérer en base.
+- Le besoin d'afficher des données dans la Web app pendant le développement pourrait aussi être résolu par une autre solution, qui est en cours d'évaluation. On pourrait insérer des seeds anonymisées et versionnées avec le code pour pouvoir développer l'application avec une base de donnée locale remplie. Le plus proche de cette solution dans ce qu'on a déjà est la possibilité de générer des données sous forme de lignes à insérer en base.
     - Prisma propose un mécanisme de seed qui utilise plutôt des lignes de base de données que des objets applicatifs : <https://www.prisma.io/docs/guides/database/seed-database>
 
 Notes :
