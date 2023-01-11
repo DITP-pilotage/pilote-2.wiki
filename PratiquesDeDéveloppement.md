@@ -48,7 +48,7 @@ Voir [[MisesAJourDesPaquetsNPM]].
 
 - On a trois besoins un peu différents pour générer des données de test :
     - générer des objets applicatifs pour les tests front automatisés, aujourd'hui les fixtures sont utilisées pour ça : voir le répertoire `src/fixtures`
-    - générer des objets applicatifs pour les afficher dans la Webapp pendant le développement, aujourd'hui les fixtures sont aussi utilisées pour ça
+    - générer des objets applicatifs pour les afficher dans la Webapp pendant le développement, aujourd'hui les fixtures sont aussi utilisées pour ça, cette solution a l'avantage de ne pas nécessiter de base de donnée pour le développement front
     - générer des données pour insérer des lignes en base de données pour les tests d'intégration BDD de la Webapp, aujourd'hui les builders sont utilisés pour ça, voir le répertoire `src/server/infrastructure/test/rowBuilder`.
         - Le modèle suivi est celui-ci : <https://gitlab.com/mickaelw/demo-clean-architecture-frontend/-/blob/Part1/src/app/pokemon/usecases/pokemon.builder.ts>
         - Une bonne référence pour le pattern builder est le livre "Effective Java, 3rd Edition", Item 2: Consider a builder when faced with many constructor parameters.
