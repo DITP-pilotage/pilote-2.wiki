@@ -84,3 +84,30 @@ La liste ci-dessous n'est pas exhaustive ni prescriptive, c'est une base de réf
     - Parfois, se connecter à un container one-off peut apporter des infos, comme permettre de voir le résultat du prisma generate par exemple.
     - Est-ce que je peux ouvrir un tunnel vers la base Scalingo de l'application et lancer mon application en locale sur cette base, avec la même version du code ? Est-ce que je reproduis le problème ?
 - On peut aussi contacter le support Scalingo par le chat intégré au dashboard (petite icône bleue en forme de bulle BD en bas à droite), ils peuvent nous aider à comprendre plus vite les soucis entre éléments de la plateforme, et parfois il y a même des erreurs infra de leur côté qu'ils sont les seuls à pouvoir trouver et corriger.
+
+## Connexion aux données de Scalingo
+
+Il peut être nécessaire de lancer une application locale sur la base de donnée de Scalingo.
+
+Le principe est d'ouvrir un tunnel ssh local vers la base Scalingo, et de configurer son application locale pour se connecter sur le tunnel.
+
+### Prérequis
+
+- Avoir un compte Scalingo, et avoir accès à l'application pilote-ppg sur son compte Scalingo.
+- Avoir installé le cli `scalingo` : https://doc.scalingo.com/platform/cli/start
+- Avoir mis une clé publique sur son compte Scalingo : https://dashboard.scalingo.com/account/keys
+- Avoir sa clé chargé dans son agent ssh (`ssh-add -l` pour lister les clés chargées, `ssh-add` pour charger la clé)
+    - si besoin, demander de l'aide ou voir les sections sur ssh ici : https://doc.scalingo.com/platform/getting-started
+
+### Ouvrir le tunnel ssh vers la base Scalingo
+
+Sur le dashboard Scalingo de l'application pilote-ppg, aller sur la page de gestion de l'addon Postgres :
+
+C'est le lien "Dashboard" de la ligne "PostgreSQL" dans l'encadré "Addons" à droite de cette page :
+- https://dashboard.scalingo.com/apps/osc-fr1/pilote-ppg/
+
+Cette page nous indique la commande pour ouvrir le tunnel ssh :
+
+```bash
+scalingo -a pilote-ppg db-tunnel SCALINGO_POSTGRESQL_URL
+```
