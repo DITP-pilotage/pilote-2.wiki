@@ -110,7 +110,7 @@ Cette page nous indique la commande pour ouvrir le tunnel ssh :
 scalingo -a pilote-ppg db-tunnel SCALINGO_POSTGRESQL_URL
 ```
 
-Cette commande nous indique que le tunnel est ouvert, sur `127.0.0.1:10000`.
+Quand on l'exécute, cette commande nous indique que le tunnel est ouvert, sur `127.0.0.1:10000`.
 
 ### Configurer son application pour se connecter par le tunnel
 
