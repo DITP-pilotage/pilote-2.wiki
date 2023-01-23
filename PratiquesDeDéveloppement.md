@@ -91,6 +91,10 @@ Il peut être nécessaire de lancer une application locale sur la base de donné
 
 Le principe est d'ouvrir un tunnel ssh local vers la base Scalingo, et de configurer son application locale pour se connecter sur le tunnel.
 
+### Note importante
+
+Pour l'instant l'application Web n'effectue aucune écriture en base. Si l'application Web commence à faire des écriture en base, il faudra faire très attention quand on connecte une Web app locale sur la base de prod, de ne pas changer des valeurs "pour tester", ou de bien savoir qu'on est en train de modifier les données côté Scalingo.
+
 ### Prérequis
 
 - Avoir un compte Scalingo, et avoir accès à l'application pilote-ppg sur son compte Scalingo.
