@@ -87,9 +87,9 @@ La liste ci-dessous n'est pas exhaustive ni prescriptive, c'est une base de réf
 
 ## Connexion aux données de Scalingo
 
-Il peut être nécessaire de lancer une application locale sur la base de donnée de Scalingo.
+Il peut être nécessaire de lancer une application Web locale sur la base de donnée de Scalingo.
 
-Le principe est d'ouvrir un tunnel ssh local vers la base Scalingo, et de configurer son application locale pour se connecter sur le tunnel.
+Le principe est d'ouvrir un tunnel ssh local vers la base Scalingo, et de configurer son application Web locale pour se connecter sur le tunnel.
 
 ### Note importante
 
