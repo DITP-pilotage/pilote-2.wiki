@@ -116,18 +116,18 @@ Cette commande nous indique que le tunnel est ouvert, sur `127.0.0.1:10000`.
 
 ### Configurer son application pour se connecter par le tunnel
 
-Pour que l'application utilise la base de donnée Scalingo à travers le tunnel ssh, il faut d'abord éditer la variable d'environnement `DATABASE_URL` dans son .env, avec dans l'URL :
-
-- le user
-- le mot de passe
-- le host
-- le port
-- le nom de la base
+Pour que l'application utilise la base de donnée Scalingo à travers le tunnel ssh, il faut d'abord éditer la variable d'environnement `DATABASE_URL` dans le fichier non versionné `.env`.
 
 Suite à l'opération ci-dessus, le host est `127.0.0.1`, et le port est `10000`, donc l'url aura la forme : `postgres://user:password@127.0.0.1:10000/base`.
 
 Pour trouver la valeur de `user`, `password`, et `base`, regarder la variable d'environnement de l'application Scalingo ici :
 
 - https://dashboard.scalingo.com/apps/osc-fr1/pilote-ppg/environment
+
+### Lancer son application locale en activant la base de donnée
+
+```
+USE_DATABASE=true npm run dev
+```
 
 
