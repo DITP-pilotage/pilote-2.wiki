@@ -101,9 +101,7 @@ Le principe est d'ouvrir un tunnel ssh local vers la base Scalingo, et de config
 
 ### Ouvrir le tunnel ssh vers la base Scalingo
 
-Sur le dashboard Scalingo de l'application pilote-ppg, aller sur la page de gestion de l'addon Postgres :
-
-C'est le lien "Dashboard" de la ligne "PostgreSQL" dans l'encadré "Addons" à droite de cette page :
+Sur le dashboard Scalingo de l'application pilote-ppg, aller sur la page de gestion de l'addon Postgres. C'est le lien "Dashboard" de la ligne "PostgreSQL" dans l'encadré "Addons" à droite de cette page :
 - https://dashboard.scalingo.com/apps/osc-fr1/pilote-ppg/
 
 Cette page nous indique la commande pour ouvrir le tunnel ssh :
