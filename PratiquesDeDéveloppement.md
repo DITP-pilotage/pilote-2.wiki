@@ -31,9 +31,9 @@ Voir [[ArchitectureDuBackend]].
 * Les tests d'intégration sont dans des fichiers se terminant par .integration.test.ts
 * Les fichiers de style CSS sont dans des fichiers se terminant par .module.scss
 * Les fichiers sont colocalisés et identifiés via leurs extensions   
- `Exemple: footer.ts, footer.interface.ts, footer.unit.test.ts sont tous dans le même dossier`
+`Exemple: footer.ts, footer.interface.ts, footer.unit.test.ts sont tous dans le même dossier`
 * Le code est en français au maximum. Seul le nom de certains termes techniques et standards liés aux librairies utilisées restent en anglais.  On utilise aussi le terme `récupérerXXX` dans le code qu'on écrit, qui est aussi parlant.
- `Exemple: get, set, use... restent en anglais`
+`Exemple: get, set, use... restent en anglais`
 * Le code doit être autoportant via le nommage des variables et des fonctions et doit être complété par les tests.
 * La présence de commentaire dans le code, bien que pas strictement interdite, est un bad smell et doit lever une alerte lors de la revue de code. 
 * La pratique du TDD n'est pas obligatoire, cependant il est fortement conseillé lors du pair ou du mob programming.
