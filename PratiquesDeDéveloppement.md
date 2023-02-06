@@ -84,6 +84,7 @@ La liste ci-dessous n'est pas exhaustive ni prescriptive, c'est une base de réf
     - Parfois, se connecter à un container one-off peut apporter des infos, comme permettre de voir le résultat du prisma generate par exemple.
     - Est-ce que je peux ouvrir un tunnel vers la base Scalingo de l'application et lancer mon application en locale sur cette base, avec la même version du code ? Est-ce que je reproduis le problème ?
 - On peut aussi contacter le support Scalingo par le chat intégré au dashboard (petite icône bleue en forme de bulle BD en bas à droite), ils peuvent nous aider à comprendre plus vite les soucis entre éléments de la plateforme, et parfois il y a même des erreurs infra de leur côté qu'ils sont les seuls à pouvoir trouver et corriger.
+    - Note : dire qu'on travaille sur l'app `pilote.ditp/pilote-ppg`
 
 ## Connexion aux données de Scalingo
 
