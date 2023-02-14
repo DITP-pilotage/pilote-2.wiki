@@ -2,6 +2,18 @@ Cette page documente les explorations pour concevoir les autorisations de l'appl
 
 ### Tests de performance
 
+#### Modélisation simple des autorisations
+
+```
+model chantier_permission {
+  user_id String
+  chantier_id String
+  scope String[]
+
+  @@id([user_id, chantier_id])
+}
+```
+
 #### Génération d'autorisations
 
 Création de 4000 utilisateurs avec chacun une autorisation sur 100 chantiers (soit 400_000 lignes).
@@ -25,7 +37,7 @@ from username u
 cross join (select * from chantier_id order by random() limit 100) c
 ```
 
-Selection des chantiers autorisés pour un utilisateur.
+#### Selection des chantiers autorisés pour un utilisateur
 
 ```bash
 psql service=ppg -P pager=off -c "select distinct id from chantier inner join chantier_permission cp on cp.chantier_id = chantier.id where user_id = 'user_1@example.com'"
