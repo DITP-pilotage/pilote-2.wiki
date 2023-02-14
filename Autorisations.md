@@ -16,7 +16,7 @@ model chantier_permission {
 
 #### Génération d'autorisations
 
-Création de 4000 utilisateurs avec chacun une autorisation sur 100 chantiers (soit 400_000 lignes).
+Création de 4000 utilisateurs avec chacun une autorisation sur 100 chantiers personnalisés (soit 400_000 lignes).
 
 ```sql
 delete from chantier_permission where user_id like('%example.com');
