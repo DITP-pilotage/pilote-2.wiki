@@ -28,4 +28,4 @@ KEYCLOAK_ADMIN_PASSWORD=<MON_MOT_DE_PASSE>
 PROJECT_DIR=auth
 ```
 
-
+## à copier dans le `/auth/README.md` 
