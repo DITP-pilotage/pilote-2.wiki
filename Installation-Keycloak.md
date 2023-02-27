@@ -18,14 +18,8 @@ Pour l'env de DEV:
 
 Note : comme l'application Keycloak a vocation à être stable, et que nous développons sur un monorepo, nous avons préféré ne pas déclencher de redéploiement à chaque push et conserver ce déploiement manuel. Ça évite de déclencher un redéploiement de l'IAM à chaque changement de la WebApp par exemple.
 
-## Références
+Variables d'env à configurer sur l'application Scalingo :
 
-- Guide to deploy Keycloak on Scalingo ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
-- Deploying multiple apps from a mono repository on Scalingo ~ https://scalingo.com/blog/monorepo
-
-## Annexes
-
-Liste de variables d'env:
 ```ini
 BUILDPACK_URL=https://github.com/Scalingo/buildpack-jvm-common
 KC_HTTPS_PORT=443
@@ -35,4 +29,12 @@ KEYCLOAK_ADMIN=admin
 KEYCLOAK_ADMIN_PASSWORD=<MON_MOT_DE_PASSE>
 PROJECT_DIR=auth
 ```
+
+## Références
+
+- Guide to deploy Keycloak on Scalingo ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
+- Deploying multiple apps from a mono repository on Scalingo ~ https://scalingo.com/blog/monorepo
+
+## Annexes
+
 
