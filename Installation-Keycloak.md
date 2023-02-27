@@ -1,10 +1,10 @@
-Installation Keycloak
+## Installation Keycloak
+
+La Documentation officielle a été suivie pour la création de assets de Keycloak dans le répertoire `/auth` du repository. Pour rappel, le pattern utilisé est un monorepo (voir références ci-dessous).
 
 Voir aussi :
 
 - [/auth/README.md](/DITP-pilotage/pilote-2/blob/main/auth/README.md)
-
-La Documentation officielle a été suivie pour la création de assets de Keycloak dans le répertoire `/auth` du repository. Pour rappel, le pattern utilisé est un monorepo (voir références ci-dessous).
 
 ## Installation dans une app scalingo
 
