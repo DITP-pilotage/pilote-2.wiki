@@ -13,8 +13,8 @@ Pour l'env de DEV:
 1. Création d'un application
 1. Ajout d'un addon PostgreSQL
 1. Créer les variables d'environnement dans les variables d'env (cf annexe)
-1. Lancer le déploiement (git push sur scalingo) 
-`git push scalingo-keycloak <local_branche>:master`
+1. Ajouter la remote URL Git de l'application Scalingo cible, en la nommant par exemple `scalingo-keycloak`
+1. Lancer le déploiement en faisant un git push sur scalingo, par exemple `git push scalingo-keycloak <local_branche>:master`
 
 
 ## Références
