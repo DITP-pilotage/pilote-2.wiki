@@ -35,6 +35,4 @@ PROJECT_DIR=auth
 - Guide to deploy Keycloak on Scalingo ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
 - Deploying multiple apps from a mono repository on Scalingo ~ https://scalingo.com/blog/monorepo
 
-## Annexes
-
 
