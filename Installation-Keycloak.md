@@ -1,4 +1,4 @@
-## Installation Keycloak
+# Installation Keycloak
 
 La Documentation officielle a été suivie pour la création de assets de Keycloak dans le répertoire `/auth` du repository. Pour rappel, le pattern utilisé est un monorepo (voir références ci-dessous).
 
@@ -19,12 +19,12 @@ Pour l'env de DEV:
 `git push scalingo-keycloak <local_branche>:master`
 
 
-### Références
+## Références
 
 - Guide to deploy Keycloak on Scalingo ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
 - Deploying multiple apps from a mono repository on Scalingo ~ https://scalingo.com/blog/monorepo
 
-### ANNEXES
+## ANNEXES
 
 Liste de variables d'env:
 ```ini
