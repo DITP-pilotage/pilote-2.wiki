@@ -16,6 +16,7 @@ Pour l'env de DEV:
 1. Ajouter la remote URL Git de l'application Scalingo cible, en la nommant par exemple `scalingo-keycloak`
 1. Lancer le déploiement en faisant un git push sur le remote Scalingo, par exemple `git push scalingo-keycloak <local_branche>:master`
 
+Note : comme l'application Keycloak a vocation à être stable, et que nous développons sur un monorepo, nous avons préféré ne pas déclencher de redéploiement à chaque push et conserver ce déploiement manuel. Ça évite de déclencher un redéploiement de l'IAM à chaque changement de la WebApp par exemple.
 
 ## Références
 
