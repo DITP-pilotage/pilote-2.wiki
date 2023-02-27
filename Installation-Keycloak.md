@@ -1,5 +1,3 @@
-# Installation Keycloak
-
 La Documentation officielle a été suivie pour la création de assets de Keycloak dans le répertoire `/auth` du repository. Pour rappel, le pattern utilisé est un monorepo (voir références ci-dessous).
 
 Voir aussi :
