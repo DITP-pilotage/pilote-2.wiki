@@ -25,6 +25,7 @@ Voir [[ArchitectureDuBackend]].
   * Pas de fast forward
 
 ## Code
+
 * Nous avons mis en place des linters standards et assez stricts afin de garantir au maximum l'homogénéité du code et le respect de bonnes pratiques
 * Les interfaces et types Typescript sont dans des fichiers se terminant par .interface.ts
 * Les [[TestsUnitaires]] sont dans des fichiers se terminant par .unit.test.ts
@@ -58,6 +59,12 @@ Voir [[MisesAJourDesPaquetsNPM]].
 Notes :
 - Les objets applicatifs sont légèrement différents dans leur structure des objets représentants les lignes de bases de données, donc on ne peut pas forcément utiliser les mêmes builders / fixtures pour les deux
 - Comme l'application Web ne fait que des lectures sur la base, on n'a pas de méthode d'insertion de données applicatives à ce jour
+
+## Workflow data -> application
+
+Voir :
+
+- [[IntégrationDePrismaEtDbt]]
 
 ## Checklist de diagnostic d'un soucis sur l'application
 
