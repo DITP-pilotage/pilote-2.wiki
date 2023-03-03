@@ -30,9 +30,25 @@ KEYCLOAK_ADMIN_PASSWORD=<MON_MOT_DE_PASSE>
 PROJECT_DIR=auth
 ```
 
+## Point d'attention
+
+Attention, dans le guide Scalingo ci-ils donnent une commande qui ne fonctionne pas correctement pour le Procfile :
+
+```
+web: bash /app/create-env.sh && /app/bin/kc.sh start-dev
+```
+
+Mais ça ne fonctionne pas silencieusement, les variables du script `create-env.sh` ne sont pas visibles pour la suite de la commande et ça ne crée pas le lien Keycloak / base de données => Keycloak fonctionne en RAM sans doute, et on a perdu les realms et conf à l'occasion d'un redeploy.
+
+On l'a corrigé en mettant dans le Procfile :
+
+```
+web: bash -c 'source /app/create-env.sh && /app/bin/kc.sh start-dev'
+```
+
 ## Références
 
-- Guide to deploy Keycloak on Scalingo ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
+- Guide to deploy Keycloak on Scalingo (voir point d'attention ci-dessus) ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
 - Deploying multiple apps from a mono repository on Scalingo ~ https://scalingo.com/blog/monorepo
 
 
