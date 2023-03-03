@@ -22,7 +22,8 @@ Variables d'env à configurer sur l'application Scalingo :
 
 ```ini
 BUILDPACK_URL=https://github.com/Scalingo/buildpack-jvm-common
-KC_HOSTNAME_URL=https://dev-keycloak-ditp.osc-fr1.scalingo.ioKC_HTTPS_PORT=443
+KC_HOSTNAME_URL=https://dev-keycloak-ditp.osc-fr1.scalingo.io
+KC_HTTPS_PORT=443
 KC_HTTP_PORT=$PORT
 KC_PROXY=edge
 KEYCLOAK_ADMIN=admin
