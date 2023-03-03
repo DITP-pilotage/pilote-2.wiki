@@ -32,7 +32,7 @@ PROJECT_DIR=auth
 
 ## Point d'attention
 
-Attention, dans le guide Scalingo ci-ils donnent une commande qui ne fonctionne pas correctement pour le Procfile :
+Attention, dans le guide Scalingo ci-dessous ils donnent une commande qui ne fonctionne pas correctement pour le Procfile :
 
 ```
 web: bash /app/create-env.sh && /app/bin/kc.sh start-dev
