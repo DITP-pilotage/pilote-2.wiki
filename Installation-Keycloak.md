@@ -47,6 +47,8 @@ On l'a corrigé en mettant dans le Procfile :
 web: bash -c 'source /app/create-env.sh && /app/bin/kc.sh start-dev'
 ```
 
+Une fois l'instance créée et la base initialisée, on peut désactiver les variables d'env `KEYCLOAK_ADMIN*` pour que Keycloak n'essaie pas de recréer l'utilisateur admin à chaque déploiement (à vérifier).
+
 ## Conf initiale dans l'interface admin
 
 Dans l'interface admin, créer le Realm DITP et basculer dessus.
