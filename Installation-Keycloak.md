@@ -47,6 +47,27 @@ On l'a corrigé en mettant dans le Procfile :
 web: bash -c 'source /app/create-env.sh && /app/bin/kc.sh start-dev'
 ```
 
+## Conf initiale dans l'interface admin
+
+Dans l'interface admin, créer le Realm DITP et basculer dessus.
+
+Dans la configuration du realm, créer un client pilote, avec description "Pilote webapp"
+... cocher x 
+
+Mettre l'url de la webapp dans Valid redirect URIs `https://dev-pilote-ditp. xxx
+
+Créer un utilisateur dans keycloak pour qu'on puisse se connecter sur la webapp xxx, et lui ajouter un credential de type password xxx
+
+Dans la webapp, vérifier les variables d'env `KEYCLOAK_*`, mettre les creds client id et client secret xxx et redémarer la webapp
+
+Dans l'admin keycloak, Realms settings, mettre un display name, mettre le login theme ditp, et dans l'onglet localization mettre en fr xxx
+
+Dans Login, activer forgot password et remember me
+
+Dans Authentication, dans les policies, choisir les contraintes sur les mots de passe par exemple (non recommandé ?)
+
+
+
 ## Références
 
 - Guide to deploy Keycloak on Scalingo (voir point d'attention ci-dessus) ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
