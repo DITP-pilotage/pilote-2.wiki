@@ -61,7 +61,7 @@ Cocher "Client authentication", "Standard flow", "Direct access grants" et laiss
 
 ![Screenshot from 2023-03-03 10-59-14](https://user-images.githubusercontent.com/7529/223060503-e6b3135b-8d60-4df4-92da-6279fd05bd1d.png)
 
-Mettre l'url de la webapp dans Valid redirect URIs `https://dev-pilote-ditp.osc-fr1.scalingo.io` (adapter).
+Mettre l'url de la webapp dans Valid redirect URIs `https://dev-pilote-ditp.osc-fr1.scalingo.io` (adapter l'URL à votre cas), ainsi que les "Valid redirect URIs" et "Valid post logout redirect URIs" (à vérifier) à `https://dev-pilote-ditp.osc-fr1.scalingo.io/api/auth/*`.
 
 ![Screenshot from 2023-03-03 11-01-12](https://user-images.githubusercontent.com/7529/223061193-516a13ba-727d-4cbd-8771-726adf8e071c.png)
 
