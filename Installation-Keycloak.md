@@ -67,11 +67,15 @@ Mettre l'url de la webapp dans Valid redirect URIs `https://dev-pilote-ditp.osc-
 
 Dans le menu Users, créer un utilisateur dans keycloak pour qu'on puisse se connecter sur la webapp, et lui ajouter un credential de type password.
 
-Dans la webapp, vérifier les variables d'env `KEYCLOAK_*`, mettre les creds client id et client secret xxx et redémarer la webapp
+Dans la webapp, vérifier les variables d'env `KEYCLOAK_*`, mettre les creds client id et client secret (à récupérer sur l'admin Keycloak) et redémarer la webapp.
 
-Dans l'admin keycloak, Realms settings, mettre un display name, mettre le login theme ditp, et dans l'onglet localization mettre en fr xxx
+![Screenshot from 2023-03-06 10-02-42](https://user-images.githubusercontent.com/7529/223064478-b7532d7c-bb9e-4c91-939e-f6571312f073.png)
 
-Dans Login, activer forgot password et remember me
+Dans l'admin keycloak, Realms settings, mettre un display name, mettre le login theme ditp, et dans l'onglet localization mettre en fr
+
+![Screenshot from 2023-03-06 10-03-51](https://user-images.githubusercontent.com/7529/223065892-820aa4a4-7b99-44e9-8ccc-d31a9363764f.png)
+
+Dans Login, activer "Forgot password" et "Remember me".
 
 Dans Authentication, dans les policies, choisir les contraintes sur les mots de passe par exemple (non recommandé ?)
 
