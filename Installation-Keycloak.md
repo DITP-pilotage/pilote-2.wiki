@@ -53,8 +53,9 @@ Une fois l'instance créée et la base initialisée, on peut désactiver les var
 
 Dans l'interface admin, créer le Realm DITP et basculer dessus.
 
-Dans la configuration du realm, créer un client pilote, avec description "Pilote webapp"
-... cocher x 
+Dans la configuration du realm, créer un client pilote, avec description "Pilote webapp". Cocher "Client authentication", "Standard flow", "Direct access grants" et laisser le reste décoché.
+
+![Screenshot from 2023-03-03 10-59-14](https://user-images.githubusercontent.com/7529/223060503-e6b3135b-8d60-4df4-92da-6279fd05bd1d.png)
 
 Mettre l'url de la webapp dans Valid redirect URIs `https://dev-pilote-ditp. xxx
 
