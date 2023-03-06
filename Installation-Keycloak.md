@@ -53,11 +53,17 @@ Une fois l'instance créée et la base initialisée, on peut désactiver les var
 
 Dans l'interface admin, créer le Realm DITP et basculer dessus.
 
-Dans la configuration du realm, créer un client pilote, avec description "Pilote webapp". Cocher "Client authentication", "Standard flow", "Direct access grants" et laisser le reste décoché.
+Dans la configuration du realm, créer un client pilote, avec description "Pilote webapp".
+
+![Screenshot from 2023-03-03 10-59-22](https://user-images.githubusercontent.com/7529/223061013-9c55ec18-9e0b-4af2-8803-392274018bae.png)
+
+Cocher "Client authentication", "Standard flow", "Direct access grants" et laisser le reste décoché.
 
 ![Screenshot from 2023-03-03 10-59-14](https://user-images.githubusercontent.com/7529/223060503-e6b3135b-8d60-4df4-92da-6279fd05bd1d.png)
 
-Mettre l'url de la webapp dans Valid redirect URIs `https://dev-pilote-ditp. xxx
+Mettre l'url de la webapp dans Valid redirect URIs `https://dev-pilote-ditp.osc-fr1.scalingo.io` (adapter).
+
+![Screenshot from 2023-03-03 11-01-12](https://user-images.githubusercontent.com/7529/223061193-516a13ba-727d-4cbd-8771-726adf8e071c.png)
 
 Créer un utilisateur dans keycloak pour qu'on puisse se connecter sur la webapp xxx, et lui ajouter un credential de type password xxx
 
