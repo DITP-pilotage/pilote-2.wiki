@@ -1,4 +1,4 @@
-La Documentation officielle a été suivie pour la création de assets de Keycloak dans le répertoire `/auth` du repository. Pour rappel, le pattern utilisé est un monorepo (voir références en fin d'article).
+La Documentation officielle a été suivie pour la création de assets de Keycloak dans le répertoire [/auth/](/DITP-pilotage/pilote-2/blob/main/auth/) du repository. Pour rappel, le pattern utilisé est un monorepo (voir références en fin d'article).
 
 Voir aussi :
 
@@ -86,6 +86,12 @@ Dans Authentication, dans les policies, choisir les contraintes sur les mots de 
 
 ![Screenshot from 2023-03-06 10-14-58](https://user-images.githubusercontent.com/7529/223067126-4e402fd1-b3e6-4ea0-b9f9-9beacf48ce7d.png)
 
+## Gestion du thème
+
+Le thème est customizable et se trouve dans le répertoire [/auth/themes/ditp/login](/DITP-pilotage/pilote-2/blob/main/auth/themes/ditp/login). 
+
+La référence suivie pour construire ce thème est le thème de base de keycloak à la date de l'installation :
+- https://github.com/genny-project/keycloak-themes/tree/c205857/themes/base/login
 
 ## Références
 
