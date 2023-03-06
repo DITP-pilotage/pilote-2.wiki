@@ -77,8 +77,11 @@ Dans l'admin keycloak, Realms settings, mettre un display name, mettre le login 
 
 Dans Login, activer "Forgot password" et "Remember me".
 
+![Screenshot from 2023-03-06 10-11-17](https://user-images.githubusercontent.com/7529/223066272-588359db-4b67-45f0-aec2-b85aacaf1378.png)
+
 Dans Authentication, dans les policies, choisir les contraintes sur les mots de passe par exemple (non recommandé ?)
 
+![Screenshot from 2023-03-06 10-14-58](https://user-images.githubusercontent.com/7529/223067126-4e402fd1-b3e6-4ea0-b9f9-9beacf48ce7d.png)
 
 
 ## Références
