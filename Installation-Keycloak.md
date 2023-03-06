@@ -65,7 +65,7 @@ Mettre l'url de la webapp dans Valid redirect URIs `https://dev-pilote-ditp.osc-
 
 ![Screenshot from 2023-03-03 11-01-12](https://user-images.githubusercontent.com/7529/223061193-516a13ba-727d-4cbd-8771-726adf8e071c.png)
 
-Créer un utilisateur dans keycloak pour qu'on puisse se connecter sur la webapp xxx, et lui ajouter un credential de type password xxx
+Dans le menu Users, créer un utilisateur dans keycloak pour qu'on puisse se connecter sur la webapp, et lui ajouter un credential de type password.
 
 Dans la webapp, vérifier les variables d'env `KEYCLOAK_*`, mettre les creds client id et client secret xxx et redémarer la webapp
 
