@@ -93,6 +93,8 @@ Le thème est customizable et se trouve dans le répertoire [/auth/themes/ditp/l
 La référence suivie pour construire ce thème est le thème de base de keycloak à la date de l'installation :
 - https://github.com/genny-project/keycloak-themes/tree/c205857/themes/base/login
 
+Tous les fichiers templates n'ont pas été utilisés car nous n'utilisons pas toutes les pages et composants disponibles.
+
 ## Références
 
 - Guide to deploy Keycloak on Scalingo (voir point d'attention ci-dessus) ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
