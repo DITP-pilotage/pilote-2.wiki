@@ -69,3 +69,14 @@ Voir par exemple la méthode `mapToDomain()` dans la fonction ci-dessous, qui tr
 ```
 
 Dans cet exemple, la fonction `mapToDomain()` a la responsabilité de construire un objet métier à partir de l'objet Prisma.
+
+## Pour aller plus loin
+
+Pour aller plus loin, on pourrait ajouter une couche de service applicative entre les repository et les appels Web (appels Web à ce jour = `getServerSideProps` et `fetch`). Cette couche applicative serait utile pour ranger l'orchestration des repositories quand elle devient compliquée. Quand l'application exposera des écritures, cette couche applicative pourra aussi matérialiser la notion de transaction métier, et exposer des transactions métier à la couche présentation.
+
+Cette couche de service applicative associée à la couche infrastructure matérialiserait alors une architecture hexagonale, ou un premier pas vers une clean architecture.
+
+Conséquences :
+- les échange entre backend et frontend seraient plus facilement identifiables
+- les lectures complexes et les (futures) transactions métier seraient mieux encapsulées et découplées de la logique de présentation
+- les lectures simples seraient complexifiées par une couche service applicative passe-plat
