@@ -74,13 +74,17 @@ Dans la webapp, vérifier les variables d'env `KEYCLOAK_*`, mettre les creds cli
 
 ![Screenshot from 2023-03-06 10-02-42](https://user-images.githubusercontent.com/7529/223064478-b7532d7c-bb9e-4c91-939e-f6571312f073.png)
 
-Dans l'admin keycloak, Realms settings, mettre un display name, mettre le login theme ditp, et dans l'onglet localization mettre en fr
+Dans l'admin keycloak, Realms settings, mettre un display name, sélectionner le login theme ditp
 
 ![Screenshot from 2023-03-06 10-03-51](https://user-images.githubusercontent.com/7529/223065892-820aa4a4-7b99-44e9-8ccc-d31a9363764f.png)
 
 Dans Login, activer "Forgot password" et "Remember me".
 
 ![Screenshot from 2023-03-06 10-11-17](https://user-images.githubusercontent.com/7529/223066272-588359db-4b67-45f0-aec2-b85aacaf1378.png)
+
+Dans l'onglet Localization, ajouter la locale 'français' et la sélectionner comme locale par défaut :
+
+![image](https://user-images.githubusercontent.com/7529/224278569-318752dc-2e8c-4b61-9af9-8c16adfbb3df.png)
 
 Dans Authentication, dans les policies, choisir les contraintes sur les mots de passe par exemple (non recommandé ?)
 
