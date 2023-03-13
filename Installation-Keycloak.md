@@ -103,23 +103,21 @@ Tous les fichiers templates n'ont pas été utilisés car nous n'utilisons pas t
 
 ### Changements à faire
 
-Sachant :
-
-Le lien cible pour la webapp étant :
+Les liens cibles pour la Webapp et Keycloak étant :
 
 - TARGET_WEBAPP_URL=https://pilote.modernisation.gouv.fr
 - TARGET_KEYCLOAK_URL=https://auth.modernisation.gouv.fr
 
-#### Côté webapp
+#### Côté configuration Webapp
 
-Variables à changer :
+Variables d'environnement à changer :
 
 - NEXTAUTH_URL=$TARGET_WEBAPP_URL
 - KEYCLOAK_ISSUER=$TARGET_KEYCLOAK_URL/realms/DITP
 
-#### Côté Keycloak
+#### Côté configuration Keycloak
 
-Variables à changer :
+Variables d'environnement à changer :
 
 - KC_HOSTNAME_URL=$TARGET_KEYCLOAK_URL
 - KC_HOSTNAME_ADMIN_URL=<URL de l'app keycloak Scalingo>
