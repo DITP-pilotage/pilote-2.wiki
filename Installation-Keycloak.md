@@ -106,7 +106,7 @@ Tous les fichiers templates n'ont pas été utilisés car nous n'utilisons pas t
 Les liens cibles pour la Webapp et Keycloak étant :
 
 - TARGET_WEBAPP_URL=https://pilote.modernisation.gouv.fr
-- TARGET_KEYCLOAK_URL=https://auth.modernisation.gouv.fr
+- TARGET_KEYCLOAK_URL=https://auth.pilote.modernisation.gouv.fr
 
 #### Côté configuration Webapp
 
