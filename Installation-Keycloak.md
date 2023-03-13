@@ -99,6 +99,41 @@ La référence suivie pour construire ce thème est le thème de base de keycloa
 
 Tous les fichiers templates n'ont pas été utilisés car nous n'utilisons pas toutes les pages et composants disponibles.
 
+## Gestion du nom de domaine
+
+### Changements à faire
+
+Sachant :
+
+Le lien cible pour la webapp étant :
+
+- TARGET_WEBAPP_URL=https://pilote.modernisation.gouv.fr
+- TARGET_KEYCLOAK_URL=https://auth.modernisation.gouv.fr
+
+#### Côté webapp
+
+Variables à changer :
+
+- NEXTAUTH_URL=$TARGET_WEBAPP_URL
+- KEYCLOAK_ISSUER=$TARGET_KEYCLOAK_URL/realms/DITP
+
+#### Côté Keycloak
+
+Variables à changer :
+
+- KC_HOSTNAME_URL=$TARGET_KEYCLOAK_URL
+- KC_HOSTNAME_ADMIN_URL=<URL de l'app keycloak Scalingo>
+
+Dans la conf du client `pilote` du realm `DITP`, dans la section Settings > Access settings :
+
+Valid redirect URIs -> `$TARGET_WEBAPP_URL/api/auth/*`
+Valid post logout redirect URIs -> `$TARGET_WEBAPP_URL/api/auth/*`
+Web origins -> `$TARGET_WEBAPP_URL`
+
+### Certificats
+
+Scalingo va essayer de générer des certificats letsencrypt, mais nous n'en avons pas besoin. Dans le dashboard Scalingo, sur l'application cible, dans l'onglet Settings, section Domain / SSL, ajouter le nom de domain s'il n'est pas déjà configuré, puis, si une erreur letsencrypt apparaît, cliquer sur le petit crayon rouge et uploader le certificat et la clé.
+
 ## Références
 
 - Guide to deploy Keycloak on Scalingo (voir point d'attention ci-dessus) ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
