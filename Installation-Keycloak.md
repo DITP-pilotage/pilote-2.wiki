@@ -124,9 +124,9 @@ Variables d'environnement à changer :
 
 Dans la conf du client `pilote` du realm `DITP`, dans la section Settings > Access settings :
 
-Valid redirect URIs -> `$TARGET_WEBAPP_URL/api/auth/*`
-Valid post logout redirect URIs -> `$TARGET_WEBAPP_URL/api/auth/*`
-Web origins -> `$TARGET_WEBAPP_URL`
+- Valid redirect URIs -> `$TARGET_WEBAPP_URL/api/auth/*`
+- Valid post logout redirect URIs -> `$TARGET_WEBAPP_URL/api/auth/*`
+- Web origins -> `$TARGET_WEBAPP_URL`
 
 ### Certificats
 
