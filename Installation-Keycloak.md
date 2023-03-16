@@ -132,9 +132,21 @@ Dans la conf du client `pilote` du realm `DITP`, dans la section Settings > Acce
 
 Scalingo va essayer de générer des certificats letsencrypt, mais nous n'en avons pas besoin. Dans le dashboard Scalingo, sur l'application cible, dans l'onglet Settings, section Domain / SSL, ajouter le nom de domain s'il n'est pas déjà configuré, puis, si une erreur letsencrypt apparaît, cliquer sur le petit crayon rouge et uploader le certificat et la clé.
 
+## Configuration de l'addon Scalingo OpenVPN
+
+On a suivi la conf normale, mais on tombait sur l'erreur `! Fail to start OpenVPN daemon`.
+
+Pour corriger ça, on a ajouté les lignes suivantes dans le contenu du fichier `.<name>.ovpn` (champs `OpenVPN config file` de la conf Scalingo). Ces lignes manquaient au fichier qu'on nous a fournit, et permettent à Scalingo de trouver les contenus correspondants (hypothèse).
+
+```
+ca ca.pem
+cert cert.pem
+key key.pem
+```
+
+
 ## Références
 
 - Guide to deploy Keycloak on Scalingo (voir point d'attention ci-dessus) ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
 - Deploying multiple apps from a mono repository on Scalingo ~ https://scalingo.com/blog/monorepo
-
-
+- Scalingo OpenVPN ~
