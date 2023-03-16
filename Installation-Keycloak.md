@@ -142,4 +142,4 @@ Pour corriger ça, on a ajouté un élément <ca> avec le contenu du fichier .ca
 
 - Guide to deploy Keycloak on Scalingo (voir point d'attention ci-dessus) ~ https://scalingo.com/blog/guide-to-deploy-keycloak-on-scalingo
 - Deploying multiple apps from a mono repository on Scalingo ~ https://scalingo.com/blog/monorepo
-- Scalingo OpenVPN ~
+- Scalingo OpenVPN ~ https://doc.scalingo.com/addons/scalingo-openvpn/start
