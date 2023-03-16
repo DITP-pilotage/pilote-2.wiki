@@ -134,7 +134,7 @@ Scalingo va essayer de générer des certificats letsencrypt, mais nous n'en avo
 
 ## Configuration de l'addon Scalingo OpenVPN
 
-On a suivi la conf normale, mais on tombait sur l'erreur `Options error: You must define CA file (--ca) or CA path (--capath)`, concluant par `! Fail to start OpenVPN daemon`.
+On a suivi la conf normale, avec quatre fichiers pour la conf, le cert, la clé, et le ca, plus les champs user et password. Mais on tombait sur l'erreur `Options error: You must define CA file (--ca) or CA path (--capath)`, concluant par `! Fail to start OpenVPN daemon` alors qu'on avait bien la variable `SCALINGO_OPENVPN_CA` avec la bonne valeur suite à notre configuration de l'addon.
 
 Pour corriger ça, on a ajouté les lignes suivantes dans le contenu du fichier `.<name>.ovpn` (champs `OpenVPN config file` de la conf Scalingo). Ces lignes manquaient au fichier qu'on nous a fournit, et permettent à Scalingo de trouver les contenus correspondants (hypothèse).
 
