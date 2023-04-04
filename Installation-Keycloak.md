@@ -156,6 +156,21 @@ Une fois les domaines validés, Certigna nous a transmis des certificats au form
 
 - https://doc.scalingo.com/platform/app/ssl#generate-your-own-certificate-manually
 
+Ce n'est pas fini, on a eu le souci ci-dessous.
+
+#### Pb avec Next-auth
+
+Les certificats fournis fonctionnaient bien avec le navigateur, mais le code de next-auth n'arrivait pas à effectuer des requêtes sur https://auth.pilote.modernisation.gouv.fr
+
+C'était dû au fait que les certificats qu'on a récupérés ne contenaient pas les certificats intermédiaires. Le navigateur est capable de faire le job, mais une requête HTTP par Node.js échoue.
+
+Pour reproduire le pb / la correction, tester avec la commande ci-dessous qui ne doit pas renvoyer d'erreur :
+
+```bash
+$ node -e "fetch('https://pilote.modernisation.gouv.fr')"
+```
+ 
+
 ## Configuration de l'addon Scalingo OpenVPN
 
 On a suivi la conf normale, avec quatre fichiers pour la conf, le cert, la clé, et le ca, plus les champs user et password. Mais on tombait sur l'erreur `Options error: You must define CA file (--ca) or CA path (--capath)`, concluant par `! Fail to start OpenVPN daemon` alors qu'on avait bien la variable `SCALINGO_OPENVPN_CA` avec la bonne valeur suite à notre configuration de l'addon.
