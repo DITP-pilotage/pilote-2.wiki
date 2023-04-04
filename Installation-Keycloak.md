@@ -162,7 +162,7 @@ Ce n'est pas fini, on a eu le souci ci-dessous.
 
 Les certificats fournis fonctionnaient bien avec le navigateur, mais le code de next-auth n'arrivait pas à effectuer des requêtes sur https://auth.pilote.modernisation.gouv.fr
 
-C'était dû au fait que les certificats qu'on a récupérés ne contenaient pas les certificats intermédiaires. Le navigateur est capable de faire le job, mais une requête HTTP par Node.js échoue.
+C'était dû au fait que les certificats qu'on a récupérés ne contenaient pas les certificats intermédiaires. Le navigateur est capable de faire le job, mais une requête HTTP par Node.js échoue. Ce problème est remonté par Node.js, mais c'est un problème de conf des certificats, qu'il faut corriger en complétant les certificats et en les uploadants complets sur Scalingo.
 
 Pour reproduire le pb / la correction, tester avec la commande ci-dessous qui ne doit pas renvoyer d'erreur :
 
