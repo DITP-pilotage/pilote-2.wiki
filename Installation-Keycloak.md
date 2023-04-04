@@ -169,7 +169,31 @@ Pour reproduire le pb / la correction, tester avec la commande ci-dessous qui ne
 ```bash
 $ node -e "fetch('https://pilote.modernisation.gouv.fr')"
 ```
- 
+
+La correction qui a fonctionné était d'analyser le certficat fourni :
+
+```bash
+$ openssl x509 -in pilote.pem -text
+```
+
+Dans la sortie texte, on trouve la ligne :
+```
+CA Issuers - URI:http://autorite.dhimyotis.com/servicesca.der
+```
+
+On peut télécharger ce `.der` public et le convertir en `.pem` :
+
+```bash
+$ openssl x509 -inform der -in servicesca.der -out servicesca.pem
+```
+
+Ensuite joindre son contenu à la suite du certificat initial :
+
+```bash
+$ cat pilote.pem servicesca.pem > pilote_full.pem
+```
+
+Pour finir on réupload le certificat complet (`pilote_full.pem`) avec le `.key` dans l'interface Scalingo comme vu ci-dessus.
 
 ## Configuration de l'addon Scalingo OpenVPN
 
