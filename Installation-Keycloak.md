@@ -176,7 +176,7 @@ La correction qui a fonctionné était d'analyser le certficat fourni :
 $ openssl x509 -in pilote.pem -text
 ```
 
-Dans la sortie texte, on trouve la ligne :
+Dans la sortie texte, on voit qu'il n'y a qu'un certificat et pas une chaîne complète, et on trouve la ligne :
 ```
 CA Issuers - URI:http://autorite.dhimyotis.com/servicesca.der
 ```
