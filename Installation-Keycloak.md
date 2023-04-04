@@ -170,6 +170,8 @@ Pour reproduire le pb / la correction, tester avec la commande ci-dessous qui ne
 $ node -e "fetch('https://pilote.modernisation.gouv.fr')"
 ```
 
+Si la commande remonte une erreur `Error: unable to verify the first certificate` ou `UNABLE_TO_VERIFY_LEAF_SIGNATURE`, c'est probablement que le certificat fourni ne contient pas le certificat intermédiaire. Ce sont des erreurs qu'on voyait dans les logs de l'application quand les certificats incomplets étaient configurés dans Scalingo.
+
 La correction qui a fonctionné était d'analyser le certficat fourni :
 
 ```bash
