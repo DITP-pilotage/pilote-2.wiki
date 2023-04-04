@@ -132,6 +132,30 @@ Dans la conf du client `pilote` du realm `DITP`, dans la section Settings > Acce
 
 Scalingo va essayer de générer des certificats letsencrypt, mais nous n'en avons pas besoin. Dans le dashboard Scalingo, sur l'application cible, dans l'onglet Settings, section Domain / SSL, ajouter le nom de domain s'il n'est pas déjà configuré, puis, si une erreur letsencrypt apparaît, cliquer sur le petit crayon rouge et uploader le certificat et la clé.
 
+#### Pas à pas
+
+- On a généré une clé privée et une demande de certification :
+
+```bash
+$ openssl genrsa 2048 > request.key
+$ openssl req -new -key request.key > request.csr
+```
+
+La demande a été transmise à Certigna.
+
+En retour, Certigna nous a transmis un fichier de dcv, que nous avons installé sur l'application temporairement par variable d'env et procfile (en mode ultra KISS) :
+
+```
+web: bash -c 'mkdir -p tmp/.well-known/pki-validation ; echo -n $DCV_CONTENT > tmp/.well-known/pki-validation/$DCV_FILENAME ; cd tmp ; python3 -m http.server'
+```
+
+- https://www.certigna.com/faq/certigna-ssl/
+- https://www.certigna.com/presentation-des-methodes-de-validation-de-controle-de-domaine-dcv/
+
+Une fois les domaines validés, Certigna nous a transmis des certificats au format PEM, que nous avons uploadé dans Scalingo avec le .key généré précédemment.
+
+- https://doc.scalingo.com/platform/app/ssl#generate-your-own-certificate-manually
+
 ## Configuration de l'addon Scalingo OpenVPN
 
 On a suivi la conf normale, avec quatre fichiers pour la conf, le cert, la clé, et le ca, plus les champs user et password. Mais on tombait sur l'erreur `Options error: You must define CA file (--ca) or CA path (--capath)`, concluant par `! Fail to start OpenVPN daemon` alors qu'on avait bien la variable `SCALINGO_OPENVPN_CA` avec la bonne valeur suite à notre configuration de l'addon.
