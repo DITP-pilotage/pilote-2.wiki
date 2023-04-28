@@ -17,6 +17,16 @@ Tout dépend du type de documentation que vous cherchez mais voici une liste vou
 - <https://github.com/DITP-pilotage/pilote-2/blob/main/README.md>
 - <https://github.com/DITP-pilotage/pilote-2/blob/main/data/pilote_data_jobs/README.md>
 
+### Checklist pour mise en production
+
+- Choisir le commit à mettre en prod
+- Vérifier l'état souhaité des nouvelles feature flip
+- Vérifier que le commit à mettre en prod fonctionne en dev (passe fonctionnelle rapide)
+- Est-ce l'ancien code va fonctionner avec les nouvelles données (migrations et import de données)
+- Est-ce le nouveau code va fonctionner avec les anciennes données (migrations et import de données)
+- Décider si on met les nouvelles données avant le nouveau code ou l'inverse ?
+- Vérifier que la prod qu'on va remplacer est fonctionnelle avant de mettre en prod
+
 ### Historique de nos décisions d'architecture (ADR)
 
 > Le dossier /doc/adr à la racine du projet.
