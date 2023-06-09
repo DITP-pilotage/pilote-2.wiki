@@ -10,4 +10,6 @@
     - exemple : `git push prod-pilote-ditp a61d0c9c:master --no-verify --force`
 - Surveiller le déroulement du déploiement (visible dans le shell ou sur l'interface d'admin Scalingo)
 - Une fois la nouvelle version démarrée, vérifier que l'application de production fonctionne
+- Mettre à jour les données si nécessaire
 - Vérifier qu'un changement déployé fonctionne comme attendu
+- Annoncer que le mise en prod est terminée sur Tchap et Mattermost
