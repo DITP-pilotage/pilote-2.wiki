@@ -1,0 +1,10 @@
+- Choisir le commit à mettre en prod en fonction du Trello (colonne "À mettre en Prod")
+    - Vérifier qu'un commit non souhaité n'est pas inclus (si ça arrive, décider du plan à suivre)
+- Annoncer la mise en prod sur Tchap et Mattermost
+- Vérifier si des variables d'environnement doivent être ajoutées ou modifiées sur l'environnement de prod
+- Vérifier si les données doivent être mise à jour
+- Préparer en amont la mise à jour de données si nécessaire
+- ⚠️ Vérifier que l'application de prod fonctionne ~ On ne met pas en prod sur une application cassée ⚠️
+- ⚠️ Vérifier que le Keycloak de prod fonctionne ~ se déconnecter et se reconnecter ⚠️
+- Pusher le bon commit sur le remote de `prod-pilote-ditp` sur la branche master :
+    - exemple : `git push prod-pilote-ditp a61d0c9c:master --no-verify --force`
