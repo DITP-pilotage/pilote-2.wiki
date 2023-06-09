@@ -1,5 +1,5 @@
 - Choisir le commit à mettre en prod en fonction du Trello (colonne "À mettre en Prod")
-    - Vérifier qu'un commit non souhaité n'est pas inclus (si ça arrive, décider du plan à suivre)
+    - Vérifier qu'un commit non souhaité n'est pas inclus (si ça arrive, décider du plan à suivre, dans l'idéal&nbsp;: on le valide et on le met aussi en prod)
 - Annoncer la mise en prod sur Tchap et Mattermost
 - Vérifier si des variables d'environnement doivent être ajoutées ou modifiées sur l'environnement de prod
 - Vérifier si les données doivent être mise à jour
