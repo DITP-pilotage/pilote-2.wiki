@@ -62,13 +62,11 @@ Notes :
 
 ## Workflow data -> application
 
-Voir :
-
-- [[IntégrationDePrismaEtDbt]]
+Voir [[IntégrationDePrismaEtDbt]].
 
 ## Checklist de Mise En Production
 
-Voir : [[ChecklistDeMiseEnProd]]
+Voir [[ChecklistDeMiseEnProd]].
 
 ## Checklist de diagnostic d'un soucis sur l'application
 
