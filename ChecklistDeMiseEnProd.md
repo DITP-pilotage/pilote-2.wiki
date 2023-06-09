@@ -8,3 +8,6 @@
 - ⚠️ Vérifier que le Keycloak de prod fonctionne ~ se déconnecter et se reconnecter ⚠️
 - Pusher le bon commit sur le remote de `prod-pilote-ditp` sur la branche master :
     - exemple : `git push prod-pilote-ditp a61d0c9c:master --no-verify --force`
+- Surveiller le déroulement du déploiement (visible dans le shell ou sur l'interface d'admin Scalingo)
+- Une fois la nouvelle version démarrée, vérifier que l'application de production fonctionne
+- Vérifier qu'un changement déployé fonctionne comme attendu
