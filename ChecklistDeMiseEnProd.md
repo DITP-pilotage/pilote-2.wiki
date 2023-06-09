@@ -6,7 +6,7 @@
 - Préparer en amont la mise à jour de données si nécessaire
 - ⚠️ Vérifier que l'application de prod fonctionne ~ On ne met pas en prod sur une application cassée ⚠️
 - ⚠️ Vérifier que le Keycloak de prod fonctionne ~ se déconnecter et se reconnecter ⚠️
-- Pusher le bon commit sur le remote de `prod-pilote-ditp` sur la branche master :
+- Pusher le bon commit sur le remote de `prod-pilote-ditp` sur la branche master du remote :
     - exemple : `git push prod-pilote-ditp a61d0c9c:master --no-verify --force`
 - Surveiller le déroulement du déploiement (visible dans le shell ou sur l'interface d'admin Scalingo)
 - Une fois la nouvelle version démarrée, vérifier que l'application de production fonctionne
