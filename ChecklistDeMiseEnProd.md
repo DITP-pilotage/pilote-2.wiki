@@ -12,4 +12,4 @@
 - Une fois la nouvelle version démarrée, vérifier que l'application de production fonctionne
 - Mettre à jour les données si nécessaire
 - Vérifier qu'un changement déployé fonctionne comme attendu
-- Annoncer que le mise en prod est terminée sur Tchap et Mattermost
+- Annoncer que la mise en prod est terminée sur Tchap et Mattermost
