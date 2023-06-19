@@ -1,6 +1,4 @@
-## Checklist de diagnostic d'un soucis sur l'application
-
-La liste ci-dessous n'est pas exhaustive ni prescriptive, c'est une base de réflexion. Suivez ce qui semble pertinent en fonction du contexte. Quelles hypothèses souhaitez-vous confirmer ? Quelles hypothèses souhaitez-vous écarter ?
+Note : la liste ci-dessous n'est pas exhaustive ni prescriptive, c'est une base de réflexion. Suivez ce qui semble pertinent en fonction du contexte. Quelles hypothèses souhaitez-vous confirmer ? Quelles hypothèses souhaitez-vous écarter ?
 
 - Observer le problème sur l'application
     - Est-ce qu'il y a une erreur dans la console du navigateur ?
