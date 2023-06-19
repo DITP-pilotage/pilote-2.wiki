@@ -27,6 +27,31 @@ Voir description et métriques ci-dessus.
 
 ## Causes identifiées de l'incident
 
+La table `indicateur_projet_structurant` en prod avait les bons champs, mais pas le bon type pour la colonne `projet_structurant_code`. Le type de ce champ demandé par les migrations était `texte`, et le type dans la base était `bigint`.
+
+On observait alors l'erreur suivante dans les logs :2023-06-19 14:16:50.029256251 +0200 CEST [web-1] PrismaClientKnownRequestError:
+
+```
+2023-06-19 14:16:50.029260841 +0200 CEST [web-1] Invalid `prisma.indicateur_projet_structurant.findMany()` invocation:
+2023-06-19 14:16:50.029261643 +0200 CEST [web-1] Error converting field "projet_structurant_code" of expected non-nullable type "String", found incompatible value of "1001".
+2023-06-19 14:16:50.029262243 +0200 CEST [web-1] at fn.handleRequestError (/app/node_modules/@prisma/client/runtime/library.js:174:6477)
+2023-06-19 14:16:50.029262640 +0200 CEST [web-1] at fn.handleAndLogRequestError (/app/node_modules/@prisma/client/runtime/library.js:174:5907)
+2023-06-19 14:16:50.029351022 +0200 CEST [web-1] at fn.request (/app/node_modules/@prisma/client/runtime/library.js:174:5786)
+2023-06-19 14:16:50.029351648 +0200 CEST [web-1] at async t._request (/app/node_modules/@prisma/client/runtime/library.js:177:10477)
+2023-06-19 14:16:50.029352151 +0200 CEST [web-1] at async IndicateurProjetStructurantSQLRepository.récupérerParProjetStructurant (/app/.next/server/chunks/9426.js:2627:29)
+2023-06-19 14:16:50.029352537 +0200 CEST [web-1] at async getServerSideProps (/app/.next/server/pages/projet-structurant/[id].js:549:40) {
+2023-06-19 14:16:50.029352923 +0200 CEST [web-1] code: 'P2032',
+2023-06-19 14:16:50.029353383 +0200 CEST [web-1] clientVersion: '4.12.0',
+2023-06-19 14:16:50.029353758 +0200 CEST [web-1] meta: {
+2023-06-19 14:16:50.029354138 +0200 CEST [web-1] field: 'projet_structurant_code',
+2023-06-19 14:16:50.029417355 +0200 CEST [web-1] expected_type: 'String',
+2023-06-19 14:16:50.029417995 +0200 CEST [web-1] found: '1001'
+2023-06-19 14:16:50.029418422 +0200 CEST [web-1] }
+2023-06-19 14:16:50.029418863 +0200 CEST [web-1] }
+```
+
+Accessoirement, cette table n'avait pas non plus de contraintes `not null` pour les champs `id`, `nom`, et `projet_structurant_code`.
+
 ## Autres problèmes rencontrés pendant l'incident
 ## Ce qui a fonctionné correctement
 ## Contre mesures
