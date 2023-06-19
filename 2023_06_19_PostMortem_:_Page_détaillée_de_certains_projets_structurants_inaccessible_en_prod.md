@@ -75,4 +75,12 @@ Dans ce cas, l'option que nous avons suivi et qui a fonctionné a été de :
 Note : il est important qu'après ce genre d'opération, on retrouve la cohérence avec ce qui est indiqué comme fait dans `_prisma_migrations` et la structure réelle des tables.
 
 ## Contre mesures
+
+Maintenant que nous avons une dev sur laquelle nous pouvons appliquer les imports de data, nous pourrions à minima voir ces problèmes en dev à l'avenir.
+
+
 ## Plan d’actions
+
+Toujours tester l'adéquation entre code et data sur dev, ce qui n'est possible que depuis quelques jours.
+
+Nous avions aussi pensé à automatiser une vérification de la cohérence du schémas entre migrations et import de données, il y a plusieurs mois, mais faute de temps nous n'avons pas les moyens de réaliser cette amélioration.
