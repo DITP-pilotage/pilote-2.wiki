@@ -53,6 +53,9 @@ On observait alors l'erreur suivante dans les logs :
 Accessoirement, cette table n'avait pas non plus de contraintes `not null` pour les champs `id`, `nom`, et `projet_structurant_code`.
 
 ## Autres problèmes rencontrés pendant l'incident
+
+Une fois la correction ci-dessous appliquée, on a dû redémarrer l'application car le schéma PostGres avait changé, ce qui a demandé de renouveler les connexions PostGres utilisées par l'application (car celles-ci mettent en cache des query plan qui dépendent de la structure des tables) .
+
 ## Ce qui a fonctionné correctement
 ## Contre mesures
 ## Plan d’actions
