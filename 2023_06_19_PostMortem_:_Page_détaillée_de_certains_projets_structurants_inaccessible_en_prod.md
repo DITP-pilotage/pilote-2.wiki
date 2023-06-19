@@ -29,9 +29,9 @@ Voir description et métriques ci-dessus.
 
 La table `indicateur_projet_structurant` en prod avait les bons champs, mais pas le bon type pour la colonne `projet_structurant_code`. Le type de ce champ demandé par les migrations était `texte`, et le type dans la base était `bigint`.
 
-On observait alors l'erreur suivante dans les logs :2023-06-19 14:16:50.029256251 +0200 CEST [web-1] PrismaClientKnownRequestError:
-
+On observait alors l'erreur suivante dans les logs :
 ```
+2023-06-19 14:16:50.029256251 +0200 CEST [web-1] PrismaClientKnownRequestError:
 2023-06-19 14:16:50.029260841 +0200 CEST [web-1] Invalid `prisma.indicateur_projet_structurant.findMany()` invocation:
 2023-06-19 14:16:50.029261643 +0200 CEST [web-1] Error converting field "projet_structurant_code" of expected non-nullable type "String", found incompatible value of "1001".
 2023-06-19 14:16:50.029262243 +0200 CEST [web-1] at fn.handleRequestError (/app/node_modules/@prisma/client/runtime/library.js:174:6477)
