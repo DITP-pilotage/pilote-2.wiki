@@ -72,6 +72,11 @@ Voir [[ChecklistDeMiseEnProd]].
 
 Voir [[ChecklistDeDiagnosticDUnSoucisSurLApplication]].
 
+## Exemple de PostMortem
+
+Exemple de Post Mortem qui peut servir de template :
+- [[2023_06_19_PostMortem_:_Page_détaillée_de_certains_projets_structurants_inaccessible_en_prod]]
+
 ## Connexion aux données de Scalingo
 
 Il peut être nécessaire de lancer une application Web locale sur la base de donnée de Scalingo.
