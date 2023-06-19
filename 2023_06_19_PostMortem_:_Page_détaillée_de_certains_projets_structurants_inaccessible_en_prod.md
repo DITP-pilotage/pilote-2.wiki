@@ -57,5 +57,22 @@ Accessoirement, cette table n'avait pas non plus de contraintes `not null` pour 
 Une fois la correction ci-dessous appliquée, on a dû redémarrer l'application car le schéma PostGres avait changé, ce qui a demandé de renouveler les connexions PostGres utilisées par l'application (car celles-ci mettent en cache des query plan qui dépendent de la structure des tables) .
 
 ## Ce qui a fonctionné correctement
+
+On a vu que :
+- les indicateurs de projets structurants n'étaient pas utilisables en prod
+- la table en prod avait plusieurs problèmes de structure
+- reconstruire la table en prod ne nécessitait de jouer que trois scripts sql de migration (voir ci-dessous).
+- il était important de réaligner la structure de la table de prod avec ce qui était attendu au sortir des migrations
+- ces migrations ayant été marquées comme faite dans la table `_prisma_migrations`, relancer les migrations n'aurait pas corrigé le pb
+
+Dans ce cas, l'option que nous avons suivi et qui a fonctionné a été de :
+- supprimer la table `indicateur_projet_structurant` en prod (avec un drop et pas un truncate)
+- rejouer en prod les trois fichiers de migrations de cette table récente :
+    - src/database/prisma/migrations/20230510150059_creation_table_indicateur_projet_structurant/migration.sql
+    - src/database/prisma/migrations/20230607095609_ajout_colonnes_avancement_indicateur_projet_structurant/migration.sql
+    - src/database/prisma/migrations/20230609140228_ajout_colonne_projet_structurant_id_table_indicateur_projet_structurant/migration.sql
+
+Note : il est important qu'après ce genre d'opération, on retrouve la cohérence avec ce qui est indiqué comme fait dans `_prisma_migrations` et la structure réelle des tables.
+
 ## Contre mesures
 ## Plan d’actions
