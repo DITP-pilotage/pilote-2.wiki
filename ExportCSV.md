@@ -1,4 +1,4 @@
-Suite au ticket Trello 570, une optimisation de l'export CSV a été réalisée. Quelques infos à ce sujet.
+Suite au ticket Trello 380, une optimisation de l'export CSV a été réalisée. Quelques infos à ce sujet.
 
 ### Problème
 
