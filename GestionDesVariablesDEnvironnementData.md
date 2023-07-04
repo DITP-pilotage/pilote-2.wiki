@@ -1,4 +1,4 @@
-WIP
+# Gestion des variables d’environnement data 
 
 Afin de configurer vos environnements locaux et sur scalingo ([dev-datajobs-ditp](https://dashboard.scalingo.com/apps/osc-secnum-fr1/dev-datajobs-ditp) et [prod-datajobs-ditp](https://dashboard.scalingo.com/apps/osc-secnum-fr1/prod-datajobs-ditp)), il est nécessaire de comprendre les dépendances externes du projet : 
 * La première dépendance est celle à PPG_metadata, qui permet de récupérer les données de configurations des chantiers et des projets structurants. Ces données servent donc de référentiel. ⚠️ Si un fichier est déplacé ou renommé, il sera donc nécessaire de mettre à jour les variables d'environnement sur l'ensemble des environnement. Voici les variables d'environnement
