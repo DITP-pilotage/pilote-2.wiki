@@ -6,9 +6,14 @@ Afin de configurer vos environnements locaux et sur scalingo ([dev-datajobs-ditp
     * PPG_METADATA_VIEWS est le chemin vers le dossier ´views´ dans PPG_metadata.
     * PPG_METADATA_MODELS est le chemin vers le dossier ´models´ dans PPG_metadata.
     * PPG_METADATA_CONFIG_CALCUL est le chemin vers le dossier ´config_calculs/[env]´ dans PPG_metadata. Ce dossier contient notamment le fichier de parametrage des indicateurs permettant de calculer leur valeurs actuelles et taux d’avancement. Le dossier ´[env]´ permet de sélectionner au choix le fichier de test ou le fichier en production.
+    * PPG_METADATA_GITHUB_TOKEN 
 
 * La seconde dépendance est sur les données de Dfakto, qui regroupe les données d'avancement des chantiers et des projets structurants.
     * DUMP_DFAKTO_TEMP est le dossier où l’on souhaite télécharger les fichiers lors d’un import des chantiers et projets structurants de Dfakto.
+    * SSH_KEY_INGEST_DATA_DFAKTO
+    * URL_INGEST_DFAKTO
+    * USER_INGEST_CHANTIER_DFAKTO
+    * USER_INGEST_PROJET_DFAKTO
 
 * La troisième dépendance concerne la Base de Données dans lesquels on écrit les données des sources, on transforme ces données en taux d'avancement et on les expose à l'application Pilote 2.
     * PGHOST 
