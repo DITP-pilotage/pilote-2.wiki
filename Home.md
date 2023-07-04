@@ -16,7 +16,7 @@ Tout dépend du type de documentation que vous cherchez mais voici une liste vou
 
 - <https://github.com/DITP-pilotage/pilote-2/blob/main/README.md>
 - <https://github.com/DITP-pilotage/pilote-2/blob/main/data/pilote_data_jobs/README.md>
-- [Configuration et mise à jour des variables d'environnement](https://github.com/DITP-pilotage/pilote-2/wiki/GestionDesVariablesDEnvironnementData)
+- [Configuration et mise à jour des variables d'environnement pour la datajobs](https://github.com/DITP-pilotage/pilote-2/wiki/GestionDesVariablesDEnvironnementData)
 
 ### Checklist pour mise en production
 
