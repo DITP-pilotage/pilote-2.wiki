@@ -1,1 +1,9 @@
 WIP
+
+Afin de configurer vos environnements locaux et sur scalingo ([dev-datajobs-ditp](https://dashboard.scalingo.com/apps/osc-secnum-fr1/dev-datajobs-ditp) et [prod-datajobs-ditp](https://dashboard.scalingo.com/apps/osc-secnum-fr1/prod-datajobs-ditp)), il est nécessaire de comprendre les dépendances externes du projet : 
+* La première dépendance est celle à PPG_metadata, qui permet de récupérer les données de configurations des chantiers et des projets structurants. Ces données servent donc de référentiel. ⚠️ Si un fichier est déplacé ou renommé, il sera donc nécessaire de mettre à jour les variables d'environnement sur l'ensemble des environnement. Voici les variables d'environnement
+    * AAAAAA
+* La seconde dépendance est sur les données de Dfakto, qui regroupe les données d'avancement des chantiers et des projets structurants.
+    * AAAAAA
+* La troisième dépendance concerne la Base de Données dans lesquels on écrit les données des sources, on transforme ces données en taux d'avancement et on les expose à l'application Pilote 2.
+    * AAAAAA
