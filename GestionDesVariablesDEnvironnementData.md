@@ -24,12 +24,12 @@ Afin de configurer vos environnements locaux et sur scalingo ([dev-datajobs-ditp
     * DATABASE_URL est un peu spécifique, c'est concaténation des éléments ci-dessus sous la forme postgresql://[PGUSER[:PGPASSWORD]@][PGHOST][:PGPORT][/PGDATABASE][?param1=value1&...]
 
 * Par ailleurs, pour le bon fonctionnement du projets d'autres variables sont nécessaires : 
-    * ENVIRONMENT
-    * IMPORT_COMMENTAIRES
-    * INPUT_DATA_INDICATEURS
-    * SCALINGO_LOGS_URL
-    * TCHAP_BASE_URL
-    * TCHAP_ROOM_ID
-    * TCHAP_ACCESS_TOKEN
-    * SHOULD_RUN_DATA_JOBS
-    * PROJECT_DIR
+    * ENVIRONMENT permet de définir dans quel environnement on se trouve (LOCAL, DEV ou PROD)
+    * IMPORT_COMMENTAIRES, uniquement pour du local, afin de réaliser les imports massifs de commentaires
+    * INPUT_DATA_INDICATEURS, uniquement pour du local, afin de réaliser les imports massifs de mesures indicateurs
+    * SCALINGO_LOGS_URL permet de mettre un raccourci vers les logs scalingo lorsqu'un datajobs échoue
+    * TCHAP_BASE_URL url tchap afin de mettre un message lorsqu'un datajobs échoue
+    * TCHAP_ROOM_ID est l'id du canal tchap afin de mettre un message lorsqu'un datajobs échoue
+    * TCHAP_ACCESS_TOKEN est votre token tchap (dans vos paramètres) en local ou le token du service account datascience ditp sur scalingo afin de mettre un message lorsqu'un datajobs échoue
+    * SHOULD_RUN_DATA_JOBS permet d'activer ou désactiver l'exécution des datajobs en prod
+    * PROJECT_DIR permet à scalingo d'utiliser le dossier data_management comme étant la racine du projet des datajobs
