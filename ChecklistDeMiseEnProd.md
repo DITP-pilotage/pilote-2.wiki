@@ -9,9 +9,11 @@
 - Préparer en amont la mise à jour de données si nécessaire
 - Annoncer la mise en prod sur Tchap et Mattermost
 - ⚠️ Vérifier que l'application de prod fonctionne ~ On ne met pas en prod sur une application cassée ⚠️
+- ⚠️ Vérifier que les [datajobs n'ont pas été en échec dans les logs](https://dashboard.scalingo.com/apps/osc-secnum-fr1/prod-datajobs-ditp/logs) lors de leur dernier lancement automatique ⚠️
 - ⚠️ Vérifier que le Keycloak de prod fonctionne ~ se déconnecter et se reconnecter ⚠️
-- Pusher le bon commit sur le remote de `prod-pilote-ditp` sur la branche master du remote :
+- Pusher le bon commit sur le remote de `prod-pilote-ditp` sur la branche master du remote afin de mettre en prod l'application :
     - exemple : `git push prod-pilote-ditp a61d0c9c:master --no-verify --force`
+- Se connecter sur scalingo, dans l'application *prod-datajobs-ditp* puis dans l'onglet *Deploy*, aller dans *Manual deployement*. Sélectionner la branche main puis en bas de page clicker sur *Trigger deployment*. Cela permettra de mettre en prod les datajobs.
 - Surveiller le déroulement du déploiement (visible dans le shell ou sur l'interface d'admin Scalingo)
 - Une fois la nouvelle version démarrée, vérifier que l'application de production fonctionne
 - Mettre à jour les données si nécessaire
