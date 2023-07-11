@@ -15,9 +15,21 @@ Afin de configurer vos environnements locaux et sur scalingo ([dev-datajobs-ditp
     * USER_INGEST_CHANTIER_DFAKTO
     * USER_INGEST_PROJET_DFAKTO
 
-* La troisième dépendance concerne la Base de Données dans lesquels on écrit les données des sources, on transforme ces données en taux d'avancement et on les expose à l'application Pilote 2.
+* La troisième dépendance concerne la Base de Données dans laquelle on écrit les données des sources, on transforme ces données en taux d'avancement et on les expose à l'application Pilote 2. Ces variables suivent les recommandations de nommage de PostgreSQL
     * PGHOST 
     * PGPORT 
     * PGUSER 
     * PGPASSWORD 
     * PGDATABASE 
+    * DATABASE_URL est un peu spécifique, c'est concaténation des éléments ci-dessus sous la forme postgresql://[PGUSER[:PGPASSWORD]@][PGHOST][:PGPORT][/PGDATABASE][?param1=value1&...]
+
+Par ailleurs, pour le bon fonctionnement du projets d'autres variables sont nécessaires : 
+    * ENVIRONMENT
+    * IMPORT_COMMENTAIRES
+    * INPUT_DATA_INDICATEURS
+    * SCALINGO_LOGS_URL
+    * TCHAP_BASE_URL
+    * TCHAP_ROOM_ID
+    * TCHAP_ACCESS_TOKEN
+    * SHOULD_RUN_DATA_JOBS
+    * PROJECT_DIR
