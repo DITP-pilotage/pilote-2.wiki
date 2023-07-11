@@ -23,7 +23,7 @@ Afin de configurer vos environnements locaux et sur scalingo ([dev-datajobs-ditp
     * PGDATABASE 
     * DATABASE_URL est un peu spécifique, c'est concaténation des éléments ci-dessus sous la forme postgresql://[PGUSER[:PGPASSWORD]@][PGHOST][:PGPORT][/PGDATABASE][?param1=value1&...]
 
-Par ailleurs, pour le bon fonctionnement du projets d'autres variables sont nécessaires : 
+* Par ailleurs, pour le bon fonctionnement du projets d'autres variables sont nécessaires : 
     * ENVIRONMENT
     * IMPORT_COMMENTAIRES
     * INPUT_DATA_INDICATEURS
