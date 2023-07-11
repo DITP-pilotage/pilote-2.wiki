@@ -30,10 +30,10 @@ Afin de configurer vos environnements locaux et sur scalingo ([dev-datajobs-ditp
     * TCHAP_ROOM_ID est l'id du canal tchap afin de mettre un message lorsqu'un datajobs échoue
     * TCHAP_ACCESS_TOKEN est votre token tchap (dans vos paramètres) en local ou le token du service account datascience ditp sur scalingo afin de mettre un message lorsqu'un datajobs échoue
 
-* Uniquement en dev/prod : 
+* Uniquement en DEV / PROD : 
     * SHOULD_RUN_DATA_JOBS permet d'activer ou désactiver l'exécution des datajobs en prod
     * PROJECT_DIR permet à scalingo d'utiliser le dossier data_management comme étant la racine du projet des datajobs
 
-* Uniquement en local : 
+* Uniquement en LOCAL : 
     * IMPORT_COMMENTAIRES afin de réaliser les imports massifs de commentaires
     * INPUT_DATA_INDICATEURS afin de réaliser les imports massifs de mesures indicateurs
