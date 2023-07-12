@@ -28,3 +28,5 @@ dbt crée la table et Prisma crée la vue. Un job transfert les données de la t
 ### Option 4 : changer d'outil pour prisma
 
 Crainte évoquée : lors de la reprise du projet, cela peut-être compliqué de comprendre l'intégration entre dbt et Prisma.
+
+A date du 12/07/2023, la solution retenue est l'option 1. Il est donc nécessaire de vérifier qu'après chaque déploiement de l'application, les migrations prisma se soient bien passées avant de lancer le déploiement des datajobs (dbt).
