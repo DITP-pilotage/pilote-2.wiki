@@ -13,7 +13,7 @@
 - ⚠️ Vérifier que le Keycloak de prod fonctionne ~ se déconnecter et se reconnecter ⚠️
 - Mise en prod de l'application : Pusher le bon commit sur le remote de `prod-pilote-ditp` sur la branche master du remote afin de mettre en prod l'application :
     - exemple : `git push prod-pilote-ditp a61d0c9c:master --no-verify --force`
-- Mise en prod des datajobs : Si une mise en prod de l'application a été réalisée récemment, vérifier que celle-ci s'est bien déroulée (pas d'erreur dans les logs, notamment pour prisma et ses migrations). Se connecter sur scalingo, dans l'application *prod-datajobs-ditp* puis dans l'onglet *Deploy*, aller dans *Manual deployement*. Sélectionner la branche main puis en bas de page clicker sur *Trigger deployment*. 
+- Mise en prod des datajobs : Si une mise en prod de l'application a été réalisée récemment, vérifier que celle-ci s'est bien déroulée (pas d'erreur dans les logs, notamment pour prisma et ses migrations). Si tout est ok, se connecter sur scalingo, dans l'application *prod-datajobs-ditp* puis dans l'onglet *Deploy*, aller dans *Manual deployement*. Sélectionner la branche main puis en bas de page clicker sur *Trigger deployment*. 
 - Surveiller le déroulement du déploiement (visible dans le shell ou sur l'interface d'admin Scalingo)
 - Une fois la nouvelle version démarrée, vérifier que l'application de production fonctionne
 - Mettre à jour les données si nécessaire
